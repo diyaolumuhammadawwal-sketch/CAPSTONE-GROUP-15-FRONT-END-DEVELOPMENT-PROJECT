@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analytics Dashboard</title>
+
+    <!--Google Font-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!--Font Awesome-->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!--Main Stylesheet-->
+
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+
+<body>
+
+    <!--Top Navigation Starts Here-->
+
+    <header class="top-navbar">
+
+        <!--Navigation Left Starts Here-->
+
+        <div class="nav-left">
+
+            <img src="Logo.jpg" alt="NextTicket Logo" class="logo">
+
+        </div>
+
+        <!--Navigation Left Ends Here-->
+
+
+
+        <!--Navigation Centre Starts Here-->
+
+        <div class="nav-center">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="search"
+                    placeholder="Search events, attendees, reports...">
+
+            </div>
+
+        </div>
+
+        <!--Navigation Centre Ends Here-->
+
+
+
+        <!--Navigation Right Starts Here-->
+
+        <div class="nav-right">
+
+            <button
+                class="icon-btn"
+                aria-label="Notifications"
+                title="Notifications">
+
+                <i class="fa-regular fa-bell"></i>
+
+            </button>
+
+            <button class="icon-btn" aria-label="Messages" title="Messages">
+              
+
+                <i class="fa-regular fa-envelope"></i>
+
+            </button>
+
+            <button class="icon-btn" aria-label="Help" title="Help">
+
+                <i class="fa-regular fa-circle-question"></i>
+
+            </button>
+
+            <button class="export-btn">
+
+                <i class="fa-solid fa-file-export"></i>
+
+                Export Report
+
+            </button>
+
+            <div class="profile">
+
+                <img src="images/profile.jpg"
+                     alt="Profile Picture">
+
+                <div class="profile-info">
+
+                    <h4>Sarah Johnson</h4>
+
+                    <span>Organizer</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!--Navigation Right Ends Here-->
+
+    </header>
+
+    <!--Top Navigation Ends Here-->
+
+
+
+   
+
+    <!--Analytics Page Starts Here-->
+
+<div class="analytics-page">
+
+    <!--Sidebar Starts Here-->
+
+    <aside class="sidebar">
+
+        <!--Sidebar Navigation Starts Here-->
+
+        <nav class="sidebar-nav">
+
+            <ul class="sidebar-menu">
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-table-columns"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <span>
+                            <select aria-label="Events" class="Select_Submenu">
+                                <option>Events</option>
+                        <option value=""><a href="ticket_management.html">Tennis Tournament</a> </option>
+                        <option>WWE 2026 Championship</option>
+                        <option>All Stars Musical Cocert</option>
+
+                            </select>
+                        </span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-ticket"></i>
+                        <span>
+                            <select aria-label="Tickets" class="Select_Submenu" >
+                        <option value="ticket_management.html">Tickets</option>
+                        <option value="">Ticket Types</option>
+                        <option value="">Promo Codes</option>
+                        <option value="">Discounts</option>
+                       </select> 
+                        </span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>Orders</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-users"></i>
+                        <span>Attendees</span>
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="#">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Analytics</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-bullhorn"></i>
+                        <span>Marketing</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-file-lines"></i>
+                        <span>Reports</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!--Sidebar Navigation Ends Here-->
+
+
+
+        <!--Quick Actions Starts Here-->
+
+        <div class="quick-actions">
+
+            <h3>Quick Actions</h3>
+
+            <button class="quick-action-btn">
+
+                <i class="fa-solid fa-file-export"></i>
+
+                Export Report
+
+            </button>
+
+            <button class="quick-action-btn">
+
+                <i class="fa-solid fa-file-csv"></i>
+
+                Download CSV
+
+            </button>
+
+            <button class="quick-action-btn">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                Send Email
+
+            </button>
+
+        </div>
+
+        <!--Quick Actions Ends Here-->
+
+    </aside>
+
+    <!--Sidebar Ends Here-->
+
+
+
+    <!--Main Content Starts Here-->
+
+<main class="main-content">
+
+    <!--Analytics Header Starts Here-->
+
+    <section class="analytics-header">
+
+        <!--Header Left Starts Here-->
+
+        <div class="header-left">
+
+            <h1>Analytics Dashboard</h1>
+
+            <p>
+                Track your event performance and gain valuable insights into sales,
+                attendance and revenue.
+            </p>
+
+        </div>
+
+        <!--Header Left Ends Here-->
+
+
+
+        <!--Header Right Starts Here-->
+
+        <div class="header-right">
+
+            <!--Date Filter Starts Here-->
+
+            <div class="filter-box">
+
+                <label for="date-range">
+
+                    Date Range
+
+                </label>
+
+                <select id="date-range">
+
+                    <option>Last 30 Days</option>
+
+                    <option>Last 7 Days</option>
+
+                    <option>This Month</option>
+
+                    <option>This Year</option>
+
+                </select>
+
+            </div>
+
+            <!--Date Filter Ends Here-->
+
+
+
+            <!--Event Filter Starts Here-->
+
+            <div class="filter-box">
+
+                <label for="event">
+
+                    Event
+
+                </label>
+
+                <select id="event" aria-label=" Events">
+
+                    <option>All Events</option>
+
+                    <option>Summer Music Festival</option>
+
+                    <option>Business Conference</option>
+
+                    <option>Comedy Night</option>
+
+                </select>
+
+            </div>
+
+            <!--Event Filter Ends Here-->
+
+
+
+            <!--Export Button Starts Here-->
+
+            <button class="header-export-btn">
+
+                <i class="fa-solid fa-file-export"></i>
+
+                Export Report
+
+            </button>
+
+            <!--Export Button Ends Here-->
+
+        </div>
+
+        <!--Header Right Ends Here-->
+
+    </section>
+
+    <!--Analytics Header Ends Here-->
+<!--Statistics Cards Starts Here-->
+
+<section class="statistics-cards">
+
+    <!--Total Revenue Card Starts Here-->
+
+    <article class="stat-card">
+
+        <div class="stat-icon revenue">
+
+            <i class="fa-solid fa-wallet"></i>
+
+        </div>
+
+        <div class="stat-details">
+
+            <h5>Total Revenue</h5>
+
+            <h2>₦5.42M</h2>
+
+            <p>
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                18% vs last 30 days
+            </p>
+
+        </div>
+
+    </article>
+
+    <!--Total Revenue Card Ends Here-->
+
+
+
+    <!--Tickets Sold Card Starts Here-->
+
+    <article class="stat-card">
+
+        <div class="stat-icon tickets">
+
+            <i class="fa-solid fa-ticket"></i>
+
+        </div>
+
+        <div class="stat-details">
+
+            <h5>Tickets Sold</h5>
+
+            <h2>4,560</h2>
+
+            <p>
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                12% vs last 30 days
+            </p>
+
+        </div>
+
+    </article>
+
+    <!--Tickets Sold Card Ends Here-->
+
+
+
+    <!--Attendees Card Starts Here-->
+
+    <article class="stat-card">
+
+        <div class="stat-icon attendees">
+
+            <i class="fa-solid fa-users"></i>
+
+        </div>
+
+        <div class="stat-details">
+
+            <h5>Attendees</h5>
+
+            <h2>3,240</h2>
+
+            <p>
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                8% vs last 30 days
+            </p>
+
+        </div>
+
+    </article>
+
+    <!--Attendees Card Ends Here-->
+
+
+
+    <!--Conversion Rate Card Starts Here-->
+
+    <article class="stat-card">
+
+        <div class="stat-icon conversion">
+
+            <i class="fa-solid fa-percent"></i>
+
+        </div>
+
+        <div class="stat-details">
+
+            <h5>Conversion Rate</h5>
+
+            <h2>71%</h2>
+
+            <p>
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                5% vs last 30 days
+            </p>
+
+        </div>
+
+    </article>
+
+    <!--Conversion Rate Card Ends Here-->
+
+</section>
+
+<!--Statistics Cards Ends Here-->
+<!--Filter Toolbar Starts Here-->
+
+<section class="filter-toolbar">
+
+    <!--Date Range Starts Here-->
+
+    <div class="filter-group">
+
+        <i class="fa-regular fa-calendar"></i>
+
+        <select aria-label="Filter">
+
+            <option>Select Date Range</option>
+
+            <option value="">Today</option>
+
+            <option value="">Last 7 Days</option>
+
+            <option value="">Last 30 Days</option>
+
+            <option value="">This Month</option>
+
+            <option value="">This Year</option>
+
+        </select>
+
+    </div>
+
+    <!--Date Range Ends Here-->
+
+
+
+    <!--Events Filter Starts Here-->
+
+    <div class="filter-group">
+
+        <select aria-label="Filter">
+
+            <option>All Events</option>
+
+            <option>Afro Beats Live Concert</option>
+
+            <option>Tech Innovators Summit</option>
+
+            <option>Comedy Night Live</option>
+
+        </select>
+
+    </div>
+
+    <!--Events Filter Ends Here-->
+
+
+
+    <!--Ticket Type Filter Starts Here-->
+
+    <div class="filter-group">
+
+        <select aria-label="Filter">
+
+            <option>All Ticket Types</option>
+
+            <option>VIP</option>
+
+            <option>Standard</option>
+
+            <option>Early Bird</option>
+
+            <option>Regular</option>
+
+        </select>
+
+    </div>
+
+    <!--Ticket Type Filter Ends Here-->
+
+
+
+    <!--Channel Filter Starts Here-->
+
+    <div class="filter-group">
+
+        <select aria-label="filter">
+
+            <option>Affiliate Channel</option>
+
+            <option>Website</option>
+
+            <option>Mobile App</option>
+
+            <option>Social Media</option>
+
+            <option>Email Campaign</option>
+
+        </select>
+
+    </div>
+
+    <!--Channel Filter Ends Here-->
+
+
+
+    <!--Apply Button Starts Here-->
+
+    <button class="apply-filter-btn">
+
+        <i class="fa-solid fa-sliders"></i>
+
+        Apply Filters
+
+    </button>
+
+    <!--Apply Button Ends Here-->
+
+</section>
+
+<!--Filter Toolbar Ends Here-->
+
+<!--Charts Section Starts Here-->
+
+<section class="charts-section">
+
+    <!--Revenue Trend Card Starts Here-->
+
+    <article class="chart-card revenue-chart">
+
+        <div class="card-header">
+
+            <h3>Revenue Trend</h3>
+
+            <button class="card-action" aria-label="revenue">
+
+                <i class="fa-solid fa-ellipsis"></i>
+
+            </button>
+
+        </div>
+
+        <div class="chart-placeholder1">
+
+        <!--<img src="Revenue_Trend_Chart.jpg" alt="Revenue Trend Chart">-->
+
+        </div>
+
+    </article>
+
+    <!--Revenue Trend Card Ends Here-->
+
+
+
+    <!--Tickets Sold by Event Starts Here-->
+
+    <article class="chart-card ticket-chart">
+
+        <div class="card-header">
+
+            <h3>Tickets Sold by Event</h3>
+
+            <button class="card-action" aria-label="Ticket sold">
+
+                <i class="fa-solid fa-ellipsis"></i>
+
+            </button>
+
+        </div>
+
+        <div class="chart-placeholder2">
+
+            
+
+        </div>
+
+    </article>
+
+    <!--Tickets Sold by Event Ends Here-->
+
+
+
+    <!--Revenue by Ticket Type Starts Here-->
+
+    <article class="chart-card doughnut-chart">
+
+        <div class="card-header">
+
+            <h3>Revenue by Ticket Type</h3>
+
+            <button class="card-action" aria-label="Reveenue by Ticket Type">
+
+                <i class="fa-solid fa-ellipsis"></i>
+
+            </button>
+
+        </div>
+
+        <div class="chart-placeholder3">
+
+           
+
+        </div>
+
+    </article>
+
+    <!--Revenue by Ticket Type Ends Here-->
+
+</section>
+
+<!--Charts Section Ends Here-->
+
+<!--Dashboard Bottom Section Starts Here-->
+
+<section class="dashboard-bottom">
+
+    <!--Left Column Starts Here-->
+
+    <div class="dashboard-left">
+
+        <!--Visitor Insight Starts Here-->
+
+        <article class="visitor-card">
+
+            <h3>Visitor Insight</h3>
+
+            <div class="visitor-grid">
+
+                <div class="visitor-box">
+
+                    <div class="visitor-icon yellow">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </div>
+
+                    <div>
+
+                        <p>Total Visitors</p>
+
+                        <h2>8,540</h2>
+
+                    </div>
+
+                </div>
+
+                <div class="visitor-box">
+
+                    <div class="visitor-icon green">
+
+                        <i class="fa-solid fa-user-check"></i>
+
+                    </div>
+
+                    <div>
+
+                        <p>Returning Visitors</p>
+
+                        <h2>2,210</h2>
+
+                    </div>
+
+                </div>
+
+                <div class="visitor-box">
+
+                    <div class="visitor-icon blue">
+
+                        <i class="fa-solid fa-user-plus"></i>
+
+                    </div>
+
+                    <div>
+
+                        <p>New Visitors</p>
+
+                        <h2>6,330</h2>
+
+                    </div>
+
+                </div>
+
+                <div class="visitor-box">
+
+                    <div class="visitor-icon purple">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+                    <div>
+
+                        <p>Avg. Session Time</p>
+
+                        <h2>5m 24s</h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!--Visitor Insight Ends Here-->
+
+
+
+        <!--Sales By Channel Starts Here-->
+
+        <article class="sales-card">
+
+            <div class="card-header">
+
+                <h3>Sales by Channel</h3>
+
+            </div>
+
+            <table class="sales-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Channel</th>
+                        <th>Tickets</th>
+                        <th>Revenue</th>
+                        <th>%</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Website</td>
+
+                        <td>2,150</td>
+
+                        <td>₦2,680,000</td>
+
+                        <td>47%</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Mobile App</td>
+
+                        <td>1,650</td>
+
+                        <td>₦2,860,000</td>
+
+                        <td>35%</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Social Media</td>
+
+                        <td>500</td>
+
+                        <td>₦680,000</td>
+
+                        <td>11%</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Other</td>
+
+                        <td>260</td>
+
+                        <td>₦280,000</td>
+
+                        <td>7%</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </article>
+
+        <!--Sales By Channel Ends Here-->
+
+    </div>
+
+    <!--Left Column Ends Here-->
+
+
+
+    <!--Right Column Starts Here-->
+
+    <div class="dashboard-right">
+
+        <article class="event-card">
+
+            <h3>Tickets Sold by Event</h3>
+
+            <table class="event-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Event</th>
+                        <th>Sold</th>
+                        <th>Revenue</th>
+                        <th>Rate</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Afro Beats Live Concert</td>
+
+                        <td>500</td>
+
+                        <td>₦1,250,000</td>
+
+                        <td>98%</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Tech Innovators Summit</td>
+
+                        <td>800</td>
+
+                        <td>₦2,070,000</td>
+
+                        <td>92%</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Food & Drinks Festival</td>
+
+                        <td>400</td>
+
+                        <td>₦750,000</td>
+
+                        <td>88%</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Comedy Night Live</td>
+
+                        <td>300</td>
+
+                        <td>₦480,000</td>
+
+                        <td>85%</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Startup Pitch Night</td>
+
+                        <td>200</td>
+
+                        <td>₦320,000</td>
+
+                        <td>75%</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </article>
+
+    </div>
+
+    <!--Right Column Ends Here-->
+
+</section>
+
+<!--Dashboard Bottom Section Ends Here-->
+</main>
+
+<!--Main Content Ends Here-->
+
+</div>
+
+<!--Analytics Page Ends Here-->
+
+
+
+
+
+</body>
+
+</html>

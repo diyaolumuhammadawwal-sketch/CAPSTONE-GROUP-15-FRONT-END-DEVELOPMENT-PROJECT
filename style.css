@@ -1,0 +1,1526 @@
+/*CSS Reset*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/*Root*/
+
+:root{
+
+    --primary:#F6B800;
+    --sidebar:#ffffff;
+    --background:#f7f8fc;
+    --text:#202224;
+    --gray:#777;
+    --border:#e8e8e8;
+    --hover:#f8f5e8;
+    --white:#ffffff;
+
+}
+
+/*Body*/
+
+body{
+
+    font-family:'Inter',sans-serif;
+    background:var(--background);
+
+}
+
+/*Sidebar*/
+
+.sidebar{
+
+    position:fixed; 
+
+    left:0;
+    top:0;
+
+    width:260px;
+    height:100%;
+
+    background:var(--sidebar);
+
+    border-right:1px solid var(--border);
+
+    display:flex;
+    flex-direction:column;
+   
+    padding:20px 18px;
+
+}
+/* Side bar */
+.sidebar-nav{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+/*LOGO*/
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    width:42px;
+    height:42px;
+ 
+
+    gap:12px;
+
+    margin-bottom:22px;
+
+}
+
+/*.logo-box{
+
+    width:42px;
+    height:42px;
+
+   
+   background-image: url(Logo.jpg);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+}*/
+
+/*.logo h2{
+
+    font-size:22px;
+    font-weight:700;
+    color:var(--text);
+
+}*/
+
+/*Menu*/
+
+.menu{
+
+    list-style:none;
+
+}
+
+.menu li{
+
+    margin-bottom:8px;
+
+}
+
+.menu li a{
+
+    display:flex;
+    align-items:center;
+
+    gap:14px;
+
+    text-decoration:none;
+
+    color:var(--text);
+
+    padding:12px 15px;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+/*Hover Effect*/
+
+.menu li a:hover{
+
+    background:var(--hover);
+
+}
+
+/*Active Menu*/
+
+.active > a{
+
+    background:#FFF5D9;
+
+    color:#C88A00;
+
+    font-weight:600;
+
+}
+
+/*Submenu*/
+
+.submenu{
+
+    list-style:none;
+
+    margin-left:52px;
+
+    margin-top:10px;
+
+}
+
+.submenu li{
+
+    margin-bottom:8px;
+
+}
+
+.submenu li a{
+
+    font-size:14px;
+
+    color:var(--gray);
+
+    padding:6px 0;
+
+}
+
+.submenu-active a{
+
+    color:#000 !important;
+
+    font-weight:600;
+
+}
+
+/*Quick Actions*/
+
+/*======================================================
+                QUICK ACTIONS
+=======================================================*/
+
+.quick-actions{
+
+    margin-top:auto;
+
+    border-top:1px solid var(--border);
+
+    padding-top:18px;
+ 
+}
+/* Title */
+
+.quick-actions h4{
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:16px;
+
+    color:#555;
+
+}
+
+/*======================================================
+                QUICK BUTTON
+=======================================================*/
+
+.quick-btn{
+
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:12px 14px;
+
+    margin-bottom:10px;
+
+    border:1px solid #ECECEC;
+
+    background:#FFF8E6;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    color:#333;
+
+    transition:.25s;
+
+}
+
+.quick-btn i{
+
+    color:#D9A300;
+
+    width:18px;
+
+    text-align:center;
+
+}
+
+.quick-btn:hover{
+
+    background:var(--primary);
+
+    color:#ffffff;
+
+}
+
+.quick-btn:hover i{
+
+    color:#ffffff;
+
+}
+
+/*Responsive DesignS*/
+
+@media(max-width:992px){
+
+    .sidebar{
+
+        width:90px;
+
+        padding:20px 10px;
+
+    }
+
+    .logo h2{
+
+        display:none;
+
+    }
+
+    .menu li a{
+
+        justify-content:center;
+
+        font-size:0;
+
+    }
+
+    .menu li a i{
+
+        font-size:18px;
+
+    }
+
+    .submenu{
+
+        display:none;
+
+    }
+
+    .quick-actions{
+
+        display:none;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        left:-260px;
+
+    }
+
+}
+@media(max-width:992px){
+    .dashboard-header{
+
+    padding:30px 25px 20px;
+
+    }
+}
+
+.page-title h1{
+
+    font-size:28px;
+
+}
+
+@media(max-width:768px){
+    .dashboard-header{
+
+    padding:25px 20px;
+
+}
+
+.page-title h1{
+
+    font-size:24px;
+
+}
+
+.page-title p{
+
+    font-size:14px;
+
+}
+}
+
+/*Main Content*/
+
+.main-content{
+
+    margin-left:260px;
+
+    min-height:100vh;
+
+    background:var(--background);
+
+}
+
+/*Top Navigation*/
+
+.top-navbar{
+
+    height:80px;
+
+    background:#ffffff;
+
+    border-bottom:1px solid var(--border);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 30px;
+
+}
+
+/*Left Nav Bar*/
+
+.navbar-left{
+
+    flex:1;
+
+}
+
+/*Search Box*/
+
+.search-box{
+
+    width:380px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:12px 18px;
+
+    background:#f8f8f8;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+}
+
+.search-box i{
+
+    color:#999;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    font-size:14px;
+
+    font-family:inherit;
+
+}
+
+/*Right Nav Bar*/
+
+.navbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/*Icon Buttons*/
+
+.icon-btn{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    background:#ffffff;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+.icon-btn:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/*Create Buttons*/
+
+.create-btn{
+
+    border:none;
+
+    cursor:pointer;
+
+    background:var(--primary);
+
+    color:#000;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    transition:.3s;
+
+}
+
+.create-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+/*USER PROFILE*/
+
+.user-profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.avatar{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:700;
+
+    color:#000;
+
+}
+
+.user-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.user-role{
+
+    font-size:12px;
+
+    color:#888;
+
+}
+
+.user-name{
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:var(--text);
+
+}
+
+/*---Responsive-----*/
+
+@media(max-width:992px){
+
+    .main-content{
+
+        margin-left:90px;
+
+    }
+
+    .search-box{
+
+        width:250px;
+
+    }
+
+    .create-btn{
+
+        display:none;
+
+    }
+
+    .user-info{
+
+        display:none;
+
+    }
+
+    .stats-section{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+}
+
+@media(max-width:768px){
+
+    .main-content{
+
+        margin-left:0;
+
+    }
+
+    .top-navbar{
+
+        padding:0 15px;
+
+    }
+
+    .search-box{
+
+        width:200px;
+
+    }
+
+    .stats-section{
+
+    grid-template-columns:1fr;
+
+    padding:0 20px 30px;
+
+}
+
+    .filter-toolbar{
+
+    padding:0 20px 25px;
+
+}
+
+.toolbar-filters{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.toolbar-filters select{
+
+    width:100%;
+
+}
+
+.export-btn{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+.table-section{
+
+    padding:0 20px 30px;
+
+}
+
+.ticket-table{
+
+    min-width:900px;
+
+}
+
+.table-footer{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+}
+
+.pagination{
+
+    width:100%;
+
+    justify-content:right;
+
+}
+}
+
+/*Dashboard Header*/
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:35px 30px 25px;
+
+}
+
+/*Page Title*/
+
+.page-title h1{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:var(--text);
+
+    margin-bottom:8px;
+
+    line-height:1.2;
+
+}
+
+.page-title p{
+
+    font-size:15px;
+
+    color:var(--gray);
+
+    line-height:1.6;
+
+    max-width:600px;
+
+}
+
+/*======================================================
+                STATISTICS SECTION
+=======================================================*/
+
+.stats-section{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    padding:0 30px 35px;
+
+}
+
+/*======================================================
+                STAT CARD
+=======================================================*/
+
+.stat-card{
+
+    background:#ffffff;
+
+    border-radius:0px;
+
+    padding:5px;
+
+    display:flex;
+
+    gap:18px;
+
+    align-items:flex-start;
+
+    border:1px solid var(--border);
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+}
+
+/*======================================================
+                ICON BOX
+=======================================================*/
+
+.stat-icon{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:14px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+    flex-shrink:0;
+
+}
+
+/* Icon Colors */
+
+.yellow{
+
+    background:#FFF4D8;
+
+    color:#F6B800;
+
+}
+
+.blue{
+
+    background:#EAF3FF;
+
+    color:#2F80ED;
+
+}
+
+.green{
+
+    background:#EAFBF2;
+
+    color:#27AE60;
+
+}
+
+.red{
+
+    background:#FFECEC;
+
+    color:#EB5757;
+
+}
+
+/*======================================================
+                CARD CONTENT
+=======================================================*/
+
+.stat-content{
+
+    flex:1;
+
+}
+
+.stat-content h3{
+
+    font-size:14px;
+
+    color:var(--gray);
+
+    font-weight:500;
+
+    margin-bottom:10px;
+
+}
+
+.stat-content h2{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:var(--text);
+
+    margin-bottom:10px;
+
+}
+
+.stat-content p{
+
+    font-size:13px;
+
+    color:#888;
+
+}
+
+.positive{
+
+    color:#27AE60 !important;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    font-weight:500;
+
+}
+
+/*======================================================
+                FILTER TOOLBAR
+=======================================================*/
+
+.filter-toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:0 30px 30px;
+
+}
+
+/*======================================================
+                SEARCH BOX
+=======================================================*/
+
+.toolbar-search{
+
+    width:350px;
+
+    background:#ffffff;
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    padding:12px 18px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.toolbar-search i{
+
+    color:#999;
+
+}
+
+.toolbar-search input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    font-size:14px;
+
+    font-family:inherit;
+
+}
+
+/*======================================================
+                FILTER GROUP
+=======================================================*/
+
+.toolbar-filters{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/*======================================================
+                SELECT BOXES
+=======================================================*/
+
+.toolbar-filters select{
+
+    padding:12px 18px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    background:#ffffff;
+
+    font-size:14px;
+
+    font-family:inherit;
+
+    color:var(--text);
+
+    cursor:pointer;
+
+    outline:none;
+
+}
+
+/*======================================================
+                EXPORT BUTTON
+=======================================================*/
+
+.export-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 22px;
+
+    background:#ffffff;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.export-btn:hover{
+
+    background:var(--primary);
+
+    color:#ffffff;
+
+}
+
+/*======================================================
+                TABLE SECTION
+=======================================================*/
+
+.table-section{
+
+    padding:0 30px 40px;
+
+}
+
+/*======================================================
+                TABLE CONTAINER
+=======================================================*/
+
+.table-container{
+
+    background:#ffffff;
+
+    border:1px solid var(--border);
+
+    border-radius:16px;
+
+    overflow-x:auto;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.03);
+
+}
+
+/*======================================================
+                TABLE
+=======================================================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+/*======================================================
+                TABLE HEADER
+=======================================================*/
+
+thead{
+
+    background:#fafafa;
+
+}
+
+thead th{
+
+    padding:18px;
+
+    text-align:left;
+
+    font-size:14px;
+
+    color:#666;
+
+    font-weight:600;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+/*======================================================
+                TABLE BODY
+=======================================================*/
+
+tbody td{
+
+    padding:18px;
+
+    border-bottom:1px solid #f2f2f2;
+
+    font-size:14px;
+
+}
+
+/*======================================================
+                TICKET INFO
+=======================================================*/
+
+.ticket-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/*======================================================
+                TICKET ICON
+=======================================================*/
+
+.ticket-icon{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:12px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.vip{
+
+    background:#FFF4D8;
+
+    color:#F6B800;
+
+}
+
+.regular{
+
+    background:#EAF3FF;
+
+    color:#2F80ED;
+
+}
+
+.student{
+
+    background:#EAFBF2;
+
+    color:#27AE60;
+
+}
+
+.ticket-info h4{
+
+    margin-bottom:4px;
+
+    font-size:15px;
+
+}
+
+.ticket-info small{
+
+    color:#888;
+
+}
+
+/*======================================================
+            TICKET DETAILS
+=======================================================*/
+
+.ticket-details{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.ticket-box{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:6px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#ffffff;
+
+    font-size:13px;
+
+    flex-shrink:0;
+
+}
+
+/* Ticket Colors */
+
+.pink{
+    background:#D96BE8;
+}
+
+.blue{
+    background:#4285F4;
+}
+
+.yellow{
+    background:#D9A300;
+}
+
+.green{
+    background:#22B35A;
+}
+
+.gold{
+    background:#FFC94A;
+}
+
+/*======================================================
+            TICKET TEXT
+=======================================================*/
+
+.ticket-details h4{
+
+    font-size:14px;
+
+    margin-bottom:4px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+.ticket-details small{
+
+    color:#888;
+
+    font-size:12px;
+
+}
+
+/*======================================================
+            EVENT DETAILS
+=======================================================*/
+
+.event-details{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:5px;
+
+}
+
+.event-details strong{
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+.event-details small{
+
+    color:#777;
+
+    font-size:12px;
+
+}
+/*======================================================
+                STATUS BADGES
+=======================================================*/
+
+.status{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:4px 10px;
+
+    border-radius:6px;
+
+    font-size:11px;
+
+    font-weight:600;
+
+}
+
+.status.active{
+
+    background:#EAFBF2;
+
+    color:#22B35A;
+
+}
+
+.status.sold{
+
+    background:#FFEAEA;
+
+    color:#F04438;
+
+}
+/*======================================================
+                ACTION BUTTONS
+=======================================================*/
+
+.table-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.action-btn{
+
+    width:30px;
+
+    height:30px;
+
+    border:none;
+
+    background:transparent;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    color:#555;
+
+}
+
+.action-btn:hover{
+
+    background:#F7F7F7;
+
+    color:var(--primary);
+
+}
+/*======================================================
+                TABLE FOOTER
+=======================================================*/
+
+.table-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 22px;
+
+    background:#ffffff;
+
+}
+
+/*======================================================
+                FOOTER INFO
+=======================================================*/
+
+.table-info{
+
+    font-size:13px;
+
+    color:#888;
+
+}
+/*======================================================
+                PAGINATION
+=======================================================*/
+
+.pagination{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.page-btn{
+
+    width:32px;
+
+    height:32px;
+
+    border:1px solid #ECECEC;
+
+    background:#ffffff;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    font-size:13px;
+
+}
+
+.page-btn:hover{
+
+    background:#FFF6DA;
+
+    border-color:var(--primary);
+
+}
+
+.active-page{
+
+    background:var(--primary);
+
+    border-color:var(--primary);
+
+    color:#000;
+
+    font-weight:600;
+
+}
+.ticket-table tbody tr{
+
+    transition:.25s;
+
+}
+
+.ticket-table tbody tr:hover{
+
+    background:#FCFCFC;
+
+}
+select{
+
+    width:150px;
+
+    height:45px;
+
+    padding:10px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#fff;
+
+    color:#333;
+
+    font-size:14px solid;
+
+    font-family:Arial, sans-serif;
+}

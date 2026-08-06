@@ -1,0 +1,1545 @@
+/*--- CSS Reset Starts Here ---*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Inter",sans-serif;
+
+    background:#F5F7FB;
+
+    color:#1F2937;
+
+}
+
+/*--- CSS Reset Ends Here ---*/
+
+
+
+/*--- Root Variables Starts Here ---*/
+
+:root{
+
+    --primary:#F4B400;
+
+    --primary-hover:#E0A400;
+
+    --primary-light:#FFF5D9;
+
+    --white:#FFFFFF;
+
+    --background:#F5F7FB;
+
+    --border:#E5E7EB;
+
+    --text:#1F2937;
+
+    --text-light:#6B7280;
+
+    --shadow:0 4px 12px rgba(0,0,0,.06);
+
+}
+
+/*--- Root Variables Ends Here ---*/
+
+
+
+/*--- Top Navigation Starts Here ---*/
+
+.top-navbar{
+
+    width:100%;
+
+    height:80px;
+
+    background:var(--white);
+
+    border-bottom:1px solid var(--border);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 24px;
+
+}
+
+/*--- Top Navigation Ends Here ---*/
+
+
+
+/*--- Navigation Left Starts Here ---*/
+
+.nav-left{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.logo{
+
+    width:auto;
+
+    height:52px;
+
+    display:block;
+
+}
+
+/*--- Navigation Left Ends Here ---*/
+
+/*--- Sidebar Starts Here ---*/
+
+.sidebar{
+
+    width:250px;
+
+    min-height:calc(100vh - 80px);
+
+    background:#FFFFFF;
+
+    border-right:1px solid var(--border);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    padding:30px 20px;
+
+}
+.Select_Submenu{
+    border: none;
+    width: 100px;
+    background-color: none;
+}
+
+/*--- Sidebar Ends Here ---*/
+
+
+
+/*--- Sidebar Navigation Starts Here ---*/
+
+.sidebar-nav{
+
+    width:100%;
+
+}
+
+.sidebar-menu{
+
+    list-style:none;
+
+}
+
+.sidebar-menu li{
+
+    margin-bottom:10px;
+
+}
+
+.sidebar-menu li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px 16px;
+
+    text-decoration:none;
+
+    color:var(--text-light);
+
+    border-radius:10px;
+
+    transition:.3s;
+
+    font-size:15px;
+
+    font-weight:500;
+
+}
+
+.sidebar-menu li a:hover{
+
+    background:#FFF5D9;
+
+    color:var(--primary);
+
+}
+
+.sidebar-menu li.active a{
+
+    background:#FFF5D9;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+.sidebar-menu i{
+
+    width:20px;
+
+    text-align:center;
+
+}
+
+/*--- Sidebar Navigation Ends Here ---*/
+
+
+
+/*--- Quick Actions Starts Here ---*/
+
+.quick-actions{
+
+    margin-top:40px;
+
+}
+
+.quick-actions h3{
+
+    font-size:15px;
+
+    color:var(--text);
+
+    margin-bottom:18px;
+
+}
+
+.quick-action-btn{
+
+    width:100%;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#F8F9FB;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:0 15px;
+
+    cursor:pointer;
+
+    margin-bottom:12px;
+
+    transition:.3s;
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+.quick-action-btn:hover{
+
+    background:var(--primary);
+
+    color:#FFFFFF;
+
+}
+
+/*--- Quick Actions Ends Here ---*/
+
+
+
+/*--- Main Content Starts Here ---*/
+
+.main-content{
+
+    flex:1;
+
+    padding:35px;
+
+}
+
+/*--- Main Content Ends Here ---*/
+
+
+
+/*--- Navigation Centre Starts Here ---*/
+
+.nav-center{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:0 35px;
+
+}
+
+.search-box{
+
+    width:100%;
+
+    max-width:430px;
+
+    height:46px;
+
+    background:#F8F9FB;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:0 16px;
+
+}
+
+.search-box i{
+
+    color:#9CA3AF;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    font-size:15px;
+
+    color:var(--text);
+
+}
+
+/*--- Navigation Centre Ends Here ---*/
+
+
+
+/*--- Navigation Right Starts Here ---*/
+
+.nav-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+/*--- Navigation Right Ends Here ---*/
+
+
+
+/*--- Icon Buttons Starts Here ---*/
+
+.icon-btn{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#F8F9FB;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.icon-btn:hover{
+
+    background:var(--primary-light);
+
+}
+
+/*--- Icon Buttons Ends Here ---*/
+
+
+
+/*--- Export Button Starts Here ---*/
+
+.export-btn{
+
+    height:42px;
+
+    padding:0 18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:var(--primary);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.export-btn:hover{
+
+    background:var(--primary-hover);
+
+}
+
+/*--- Export Button Ends Here ---*/
+
+
+
+/*--- Profile Starts Here ---*/
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.profile img{
+
+    width:44px;
+
+    height:44px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.profile-info h4{
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+.profile-info span{
+
+    font-size:13px;
+
+    color:var(--text-light);
+
+}
+
+/*--- Profile Ends Here ---*/
+
+
+
+/*--- Analytics Page Starts Here ---*/
+
+.analytics-page{
+
+    display:flex;
+
+}
+
+/*--- Analytics Page Ends Here ---*/
+
+
+
+/*--- Responsive Design Starts Here ---*/
+
+@media (max-width:992px){
+
+    .search-box{
+
+        max-width:320px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .top-navbar{
+
+        flex-wrap:wrap;
+
+        height:auto;
+
+        padding:20px;
+
+        gap:16px;
+
+    }
+
+    .nav-left,
+    .nav-center,
+    .nav-right{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .nav-center{
+
+        padding:0;
+
+    }
+
+    .search-box{
+
+        max-width:100%;
+
+    }
+
+    .nav-right{
+
+        flex-wrap:wrap;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .profile-info{
+
+        display:none;
+
+    }
+
+    .export-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}
+
+/*--- Responsive Design Ends Here ---*/
+
+/*--- Analytics Header Starts Here ---*/
+
+.analytics-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+
+}
+
+/*--- Analytics Header Ends Here ---*/
+
+
+
+/*--- Header Left Starts Here ---*/
+
+.header-left{
+
+    flex:1;
+
+}
+
+.header-left h1{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:var(--text);
+
+    margin-bottom:8px;
+
+}
+
+.header-left p{
+
+    font-size:15px;
+
+    color:var(--text-light);
+
+    line-height:1.6;
+
+    max-width:650px;
+
+}
+
+/*--- Header Left Ends Here ---*/
+
+
+
+/*--- Header Right Starts Here ---*/
+
+.header-right{
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/*--- Header Right Ends Here ---*/
+
+
+
+/*--- Filter Box Starts Here ---*/
+
+.filter-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+.filter-box label{
+
+    font-size:13px;
+
+    font-weight:600;
+
+    color:var(--text-light);
+
+}
+
+.filter-box select{
+
+    width:180px;
+
+    height:45px;
+
+    padding:0 15px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    background:var(--white);
+
+    font-size:14px;
+
+    color:var(--text);
+
+    outline:none;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.filter-box select:focus{
+
+    border-color:var(--primary);
+
+}
+
+/*--- Filter Box Ends Here ---*/
+
+
+
+/*--- Header Export Button Starts Here ---*/
+
+.header-export-btn{
+
+    height:45px;
+
+    padding:0 22px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:var(--primary);
+
+    color:#000;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.header-export-btn:hover{
+
+    background:var(--primary-hover);
+
+}
+
+/*--- Header Export Button Ends Here ---*/
+
+
+
+/*--- Analytics Header Responsive Starts Here ---*/
+
+@media(max-width:768px){
+
+    .analytics-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .header-right{
+
+        width:100%;
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .filter-box{
+
+        width:100%;
+
+    }
+
+    .filter-box select{
+
+        width:100%;
+
+    }
+
+    .header-export-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}
+
+/*--- Analytics Header Responsive Ends Here ---*/
+/*--- Statistics Cards Starts Here ---*/
+
+
+.statistics-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    margin-bottom:35px;
+
+}
+
+/*--- Statistics Cards Ends Here ---*/
+
+
+
+/*--- Statistic Card Starts Here ---*/
+
+.stat-card{
+
+    background:#FFFFFF;
+
+    border:1px solid var(--border);
+
+    border-radius:none;
+
+    padding:8px;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+    transition:0.3s ease;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.05);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+
+}
+
+/*--- Statistic Card Ends Here ---*/
+
+
+
+/*--- Statistic Icon Starts Here ---*/
+
+.stat-icon{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:14px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#FFFFFF;
+
+    font-size:20px;
+
+    flex-shrink:0;
+
+}
+
+.revenue{
+
+    background:#34C759;
+
+}
+
+.tickets{
+
+    background:#F4B400;
+
+}
+
+.attendees{
+
+    background:#6C63FF;
+
+}
+
+.conversion{
+
+    background:#F59E0B;
+
+}
+
+/*--- Statistic Icon Ends Here ---*/
+
+
+
+/*--- Statistic Details Starts Here ---*/
+
+.stat-details{
+
+    flex:1;
+
+}
+
+.stat-details h5{
+
+    font-size:14px;
+
+    color:#6B7280;
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+}
+
+.stat-details h2{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#111827;
+
+    margin-bottom:8px;
+
+}
+
+.stat-details p{
+
+    font-size:13px;
+
+    color:#22C55E;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    font-weight:500;
+
+}
+
+/*--- Statistic Details Ends Here ---*/
+
+
+
+/*--- Statistics Cards Responsive Starts Here ---*/
+
+@media(max-width:1200px){
+
+    .statistics-cards{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .statistics-cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/*--- Statistics Cards Responsive Ends Here ---*/
+/*--- Filter Toolbar Starts Here ---*/
+
+.filter-toolbar{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+
+}
+
+/*--- Filter Toolbar Ends Here ---*/
+
+
+
+/*--- Filter Group Starts Here ---*/
+
+.filter-group{
+
+    flex:1;
+
+    min-width:180px;
+
+    height:46px;
+
+    background:#FFFFFF;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 15px;
+
+    transition:.3s;
+
+}
+
+.filter-group:hover{
+
+    border-color:var(--primary);
+
+}
+
+.filter-group i{
+
+    color:#9CA3AF;
+
+    margin-right:10px;
+
+    font-size:15px;
+
+}
+
+.filter-group select{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    font-size:14px;
+
+    color:var(--text);
+
+    cursor:pointer;
+
+    
+}
+
+/*--- Filter Group Ends Here ---*/
+
+
+
+/*--- Apply Filter Button Starts Here ---*/
+
+.apply-filter-btn{
+
+    height:46px;
+
+    padding:0 22px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:var(--primary);
+
+    color:#111827;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    white-space:nowrap;
+
+}
+
+.apply-filter-btn:hover{
+
+    background:var(--primary-hover);
+
+}
+
+/*--- Apply Filter Button Ends Here ---*/
+
+
+
+/*--- Filter Toolbar Responsive Starts Here ---*/
+
+@media(max-width:992px){
+
+    .filter-toolbar{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .filter-group{
+
+        width:100%;
+
+    }
+
+    .apply-filter-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}
+
+/*--- Filter Toolbar Responsive Ends Here ---*/
+
+/*--- Charts Section Starts Here ---*/
+
+.charts-section{
+
+    display:grid;
+
+    grid-template-columns:2fr 2fr 2fr;
+
+    gap:20px;
+
+    margin-bottom:35px;
+
+}
+
+/*--- Charts Section Ends Here ---*/
+
+
+
+/*--- Chart Card Starts Here ---*/
+
+.chart-card{
+
+    background:#FFFFFF;
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    padding:7px;
+
+    box-shadow:var(--shadow);
+
+}
+
+/*--- Chart Card Ends Here ---*/
+
+
+
+/*--- Card Header Starts Here ---*/
+
+.card-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.card-header h3{
+
+    font-size:18px;
+
+    color:var(--text);
+
+    font-weight:600;
+
+}
+
+/*--- Card Header Ends Here ---*/
+
+
+
+/*--- Card Action Button Starts Here ---*/
+
+.card-action{
+
+    width:34px;
+
+    height:34px;
+
+    border:none;
+
+    background:#F8F9FB;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+/*--- Card Action Button Ends Here ---*/
+
+
+
+/*--- Chart Placeholder Starts Here ---*/
+
+.chart-placeholder1{
+
+    height:200px;
+
+    /*border:2px dashed #D1D5DB;*/
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#9CA3AF;
+
+    font-size:16px;
+
+    font-weight:500;
+    background: url(Revenue_Trend_Chart.jpg) no-repeat;
+}
+.chart-placeholder2{
+
+    height:200px;
+
+    /*border:2px dashed #D1D5DB;*/
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#9CA3AF;
+
+    font-size:16px;
+
+    font-weight:500;
+    background: url(Ticket_Sold.jpg) no-repeat;
+}
+
+.chart-placeholder3{
+
+    height:200px;
+
+    /*border:2px dashed #D1D5DB;*/
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#9CA3AF;
+
+    font-size:16px;
+
+    font-weight:500;
+    background: url(Revenue_Ticket.jpg) no-repeat;
+}
+
+
+/*--- Chart Placeholder Ends Here ---*/
+
+
+
+/*--- Charts Responsive Starts Here ---*/
+
+@media(max-width:1200px){
+
+    .charts-section{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/*--- Charts Responsive Ends Here ---*/
+
+/*--- Dashboard Bottom Layout Starts Here ---*/
+
+.dashboard-bottom{
+
+    display:grid;
+
+    grid-template-columns:1.35fr 1fr;
+
+    gap:20px;
+
+    margin-top:25px;
+
+    margin-bottom:30px;
+
+}
+
+/*--- Dashboard Bottom Layout Ends Here ---*/
+
+
+
+/*--- Left Column Starts Here ---*/
+
+.dashboard-left{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+/*--- Left Column Ends Here ---*/
+
+
+
+/*--- Right Column Starts Here ---*/
+
+.dashboard-right{
+
+    display:flex;
+
+}
+
+/*--- Right Column Ends Here ---*/
+
+
+
+/*--- Shared Card Style Starts Here ---*/
+
+.visitor-card,
+.sales-card,
+.event-card{
+
+    background:#ffffff;
+
+    border:1px solid #E5E7EB;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+
+}
+
+.visitor-card h3,
+.sales-card h3,
+.event-card h3{
+
+    margin-bottom:20px;
+
+    font-size:22px;
+
+    color:#111827;
+
+}
+
+/*--- Shared Card Style Ends Here ---*/
+
+
+
+/*--- Visitor Grid Starts Here ---*/
+
+.visitor-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,2fr);
+
+    gap:18px;
+
+}
+
+.visitor-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:5px;
+
+    background:#F9FAFB;
+
+    border-radius:10px;
+
+    padding:18px;
+
+}
+
+.visitor-icon{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#ffffff;
+
+    font-size:10px;
+
+}
+
+.yellow{
+
+    background:#F4B400;
+
+}
+
+.green{
+
+    background:#34C759;
+
+}
+
+.blue{
+
+    background:#4F8EF7;
+
+}
+
+.purple{
+
+    background:#8B5CF6;
+
+}
+
+.visitor-box p{
+
+    font-size:13px;
+
+    color:#6B7280;
+
+    margin-bottom:6px;
+
+}
+
+.visitor-box h2{
+
+    font-size:36px;
+
+    color:#111827;
+
+}
+
+/*--- Visitor Grid Ends Here ---*/
+
+
+
+/*--- Tables Starts Here ---*/
+
+.sales-table,
+.event-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.sales-table th,
+.event-table th{
+
+    text-align:left;
+
+    background:#F9FAFB;
+
+    padding:14px;
+
+    font-size:14px;
+
+}
+
+.sales-table td,
+.event-table td{
+
+    padding:14px;
+
+    border-top:1px solid #ECECEC;
+
+    font-size:14px;
+
+}
+
+/*--- Tables Ends Here ---*/
+
+
+
+/*--- Responsive Starts Here ---*/
+
+@media(max-width:992px){
+
+    .dashboard-bottom{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .visitor-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/*--- Responsive Ends Here ---*/

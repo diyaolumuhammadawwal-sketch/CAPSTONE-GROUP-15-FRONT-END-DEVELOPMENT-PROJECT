@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website Title -->
+    <title>Ticket Management Dashboard</title>
+
+    <!-- Google Font (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--SIDEBAR STARTS HERE-->
+
+    <aside class="sidebar">
+
+        <!-- Logo Section -->
+        <div class="logo">
+
+            <div class="logo-box">
+                <!--<i class="fa-solid fa-ticket"></i>-->
+                <img src="Logo.jpg" alt="Logo">
+            </div>
+
+            
+
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav class="sidebar-nav">
+
+            <ul class="menu">
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-table-columns"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    
+                    
+                        <i class="fa-solid fa-calendar-days"></i>
+                       <select aria-label="sub_menu">
+                        <option>Events</option>
+                        <option>2026 Tennis Tournament</option>
+                        <option>WWE 2026 Championship</option>
+                        <option>All Stars Musical Cocert</option>
+                       </select> 
+                   
+                    
+                </li>
+
+                <!-- Active Menu -->
+                <li class="active">
+
+                   
+                        <i class="fa-solid fa-ticket"></i>
+                    
+                        <select aria-label="sub_menu">
+                        <option value="">Tickets</option>
+                        <option value="">Ticket Types</option>
+                        <option value="">Promo Codes</option>
+                        <option value="">Discounts</option>
+                       </select> 
+                    
+                    <!-- Sub Menu -->
+                    
+                    <ul class="submenu">
+                        <!--
+                        <li class="submenu-active">
+                            <a href="#">Ticket Types</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Promo Codes</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Discounts</a>
+                        </li>
+                        -->
+                    </ul>
+
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Orders
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-users"></i>
+                        Attendees
+                    </a>
+                </li>
+                <li>
+                    <a href="Analyics.html">
+                        <i class="fa-solid fa-chart-line"></i>
+                        Analytics
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-bullhorn"></i>
+                        Marketing
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-file-lines"></i>
+                        Reports
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-gear"></i>
+                        Settings
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- ==========================================
+        QUICK ACTIONS
+=========================================== -->
+
+<div class="quick-actions">
+
+    <h4>Quick Actions</h4>
+
+    <button class="quick-btn">
+
+        <i class="fa-solid fa-plus"></i>
+
+        <span>Create Event</span>
+
+    </button>
+
+    <button class="quick-btn">
+
+        <i class="fa-solid fa-qrcode"></i>
+
+        <span>Scan QR Code</span>
+
+    </button>
+
+</div>
+
+    </aside>
+
+    <!-- SIDEBAR ENDS HERE -->
+     <!--Main Content Starts -->
+
+<main class="main-content">
+
+    <!-- Top Navigation -->
+<!-- ==================================================
+                TOP NAVIGATION
+=================================================== -->
+
+<header class="top-navbar">
+
+    <!-- Left Side -->
+    <div class="navbar-left">
+        
+        <!-- Search Box -->
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                placeholder="Search events, attendees, orders..."
+            >
+
+        </div>
+
+    </div>
+
+    <!-- Right Side -->
+    <div class="navbar-right">
+
+        <!-- Notification -->
+        <button class="icon-btn" aria-label="Notification">
+            <i class="fa-regular fa-bell"></i>
+        </button>
+
+        <!-- Messages -->
+        <button class="icon-btn" aria-label="Messages">
+            <i class="fa-regular fa-envelope"></i>
+        </button>
+
+        <!-- Help -->
+        <button class="icon-btn" aria-label="Help">
+            <i class="fa-regular fa-circle-question"></i>
+        </button>
+
+        <!-- Create Ticket Button -->
+        <button class="create-btn">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Create Ticket Type
+
+        </button>
+
+        <!-- User Profile -->
+        <div class="user-profile">
+
+            <div class="avatar">
+                ON
+            </div>
+
+            <div class="user-info">
+
+                <span class="user-role">
+                    Organizer
+                </span>
+
+                <span class="user-name">
+                    Name
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!--Dashboard Header -->
+
+<section class="dashboard-header">
+
+    <!-- Page Title -->
+    <div class="page-title">
+
+        <h1>Ticket Management</h1>
+
+        <p>
+            Create and manage ticket types, promo codes and discounts.
+        </p>
+
+    </div>
+
+</section>
+<!-- ==================================================
+                STATISTICS CARDS
+=================================================== -->
+
+<section class="stats-section">
+
+    <!-- Card 1 -->
+    <article class="stat-card">
+
+        <div class="stat-icon yellow">
+            <i class="fa-solid fa-ticket"></i>
+        </div>
+
+        <div class="stat-content">
+
+            <h3>Total Ticket Types</h3>
+
+            <h2>18</h2>
+
+            <p>No change</p>
+
+        </div>
+
+    </article>
+
+    <!-- Card 2 -->
+    <article class="stat-card">
+
+        <div class="stat-icon blue">
+            <i class="fa-solid fa-users"></i>
+        </div>
+
+        <div class="stat-content">
+
+            <h3>Tickets Sold</h3>
+
+            <h2>4,560</h2>
+
+            <p class="positive">
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                12% vs last 30 days
+            </p>
+
+        </div>
+
+    </article>
+
+    <!-- Card 3 -->
+    <article class="stat-card">
+
+        <div class="stat-icon green">
+            <i class="fa-solid fa-wallet"></i>
+        </div>
+
+        <div class="stat-content">
+
+            <h3>Total Revenue</h3>
+
+            <h2>₦5,420,000</h2>
+
+            <p class="positive">
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                18% vs last 30 days
+            </p>
+
+        </div>
+
+    </article>
+
+    <!-- Card 4 -->
+    <article class="stat-card">
+
+        <div class="stat-icon red">
+            <i class="fa-solid fa-percent"></i>
+        </div>
+
+        <div class="stat-content">
+
+            <h3>Active Discounts</h3>
+
+            <h2>6</h2>
+
+            <p>No change</p>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+    <!-- ==================================================
+                FILTER TOOLBAR
+=================================================== -->
+
+<section class="filter-toolbar">
+
+    <!-- Search Input -->
+    <div class="toolbar-search">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            placeholder="Search ticket types..."
+        >
+
+    </div>
+
+    <!-- Filter Controls -->
+    <div class="toolbar-filters">
+
+        <!-- Status -->
+        <select aria-label="Filter by status">
+
+            <option>Status</option>
+            <option>Active</option>
+            <option>Inactive</option>
+            <option>Sold Out</option>
+
+        </select>
+
+        <!-- Category -->
+        <select aria-label="Filter by category">
+
+            <option>Category</option>
+            <option>VIP</option>
+            <option>Regular</option>
+            <option>Student</option>
+
+        </select>
+
+        <!-- Date -->
+        <select aria-label="Filter by date">
+
+            <option>Date</option>
+            <option>Today</option>
+            <option>This Week</option>
+            <option>This Month</option>
+
+        </select>
+
+        <!-- Export Button -->
+        <button
+            class="export-btn"
+            aria-label="Export ticket data"
+            title="Export">
+
+            <i class="fa-solid fa-download"></i>
+
+            Export
+
+        </button>
+
+    </div>
+
+</section>
+<!-- ==================================================
+                TICKET MANAGEMENT TABLE
+=================================================== -->
+
+<section class="table-section">
+
+    <!-- Table Card -->
+    <div class="table-card">
+
+        <!-- Table -->
+        <div class="table-wrapper">
+
+            <table class="ticket-table">
+
+                <!-- ==========================
+                        Table Header
+                =========================== -->
+
+                <thead>
+
+                    <tr>
+
+                        <th>Ticket Type</th>
+
+                        <th>Event</th>
+
+                        <th>Price</th>
+
+                        <th>Available</th>
+
+                        <th>Sold</th>
+
+                        <th>Status</th>
+
+                        <th>Actions</th>
+
+                    </tr>
+
+                </thead>
+
+                <!-- ==========================
+                        Table Body
+                        (Rows will be added
+                        in Part 2)
+                =========================== -->
+
+            <tbody>
+                
+
+    <!-- ==========================
+            ROW 1
+    =========================== -->
+
+    <tr>
+
+        <td>
+
+            <div class="ticket-details">
+
+                <div class="ticket-box pink">
+
+                    <i class="fa-solid fa-ticket-simple"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>VIP</h4>
+
+                    <small>ID:TKT-1001</small>
+
+                </div>
+
+            </div>
+
+        </td>
+
+        <td>
+
+            <div class="event-details">
+
+                <strong>Afro Beats Live Concert</strong>
+
+                <small>24 Aug 2026</small>
+
+            </div>
+
+        </td>
+
+        <td>₦50,000</td>
+
+        <td>150</td>
+
+        <td>100</td>
+
+        <td>
+
+            <span class="status active">
+
+                Active
+
+            </span>
+
+        </td>
+
+        <td>
+
+            <div class="table-actions">
+
+                <button class="action-btn" aria-label="Edit">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="action-btn" aria-label="Duplicate">
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+
+                <button class="action-btn" aria-label="More Options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+        </td>
+
+    </tr>
+
+    <!-- ==========================
+            ROW 2
+    =========================== -->
+
+    <tr>
+
+        <td>
+
+            <div class="ticket-details">
+
+                <div class="ticket-box blue">
+
+                    <i class="fa-solid fa-ticket-simple"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Standard</h4>
+
+                    <small>ID:TKT-1002</small>
+
+                </div>
+
+            </div>
+
+        </td>
+
+        <td>
+
+            <div class="event-details">
+
+                <strong>Afro Beats Live Concert</strong>
+
+                <small>24 Aug 2026</small>
+
+            </div>
+
+        </td>
+
+        <td>₦20,000</td>
+
+        <td>250</td>
+
+        <td>180</td>
+
+        <td>
+
+            <span class="status active">
+
+                Active
+
+            </span>
+
+        </td>
+
+        <td>
+
+            <div class="table-actions">
+
+                <button class="action-btn" aria-label="Edit">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="action-btn" aria-label="Duplicate">
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+
+                <button class="action-btn" aria-label="More Options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+        </td>
+
+    </tr>
+
+    <!-- ==========================
+            ROW 3
+    =========================== -->
+
+    <tr>
+
+        <td>
+
+            <div class="ticket-details">
+
+                <div class="ticket-box yellow">
+
+                    <i class="fa-solid fa-ticket-simple"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Early Bird</h4>
+
+                    <small>ID:TKT-1003</small>
+
+                </div>
+
+            </div>
+
+        </td>
+
+        <td>
+
+            <div class="event-details">
+
+                <strong>Tech Innovators Summit</strong>
+
+                <small>05 Sep 2026</small>
+
+            </div>
+
+        </td>
+
+        <td>₦10,000</td>
+
+        <td>0</td>
+
+        <td>200</td>
+
+        <td>
+
+            <span class="status sold">
+
+                Sold Out
+
+            </span>
+
+        </td>
+
+        <td>
+
+            <div class="table-actions">
+
+                <button class="action-btn" aria-label="Edit">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="action-btn" aria-label="Duplicate">
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+
+                <button class="action-btn" aria-label="More Options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+        </td>
+
+    </tr>
+
+    <!-- ==========================
+            ROW 4
+    =========================== -->
+
+    <tr>
+
+        <td>
+
+            <div class="ticket-details">
+
+                <div class="ticket-box green">
+
+                    <i class="fa-solid fa-ticket-simple"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Regular</h4>
+
+                    <small>ID:TKT-1004</small>
+
+                </div>
+
+            </div>
+
+        </td>
+
+        <td>
+
+            <div class="event-details">
+
+                <strong>Tech Innovators Summit</strong>
+
+                <small>05 Sep 2026</small>
+
+            </div>
+
+        </td>
+
+        <td>₦25,000</td>
+
+        <td>350</td>
+
+        <td>150</td>
+
+        <td>
+
+            <span class="status active">
+
+                Active
+
+            </span>
+
+        </td>
+
+        <td>
+
+            <div class="table-actions">
+
+                <button class="action-btn" aria-label="Edit">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="action-btn" aria-label="Duplicate">
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+
+                <button class="action-btn" aria-label="More Options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+        </td>
+
+    </tr>
+
+    <!-- ==========================
+            ROW 5
+    =========================== -->
+
+    <tr>
+
+        <td>
+
+            <div class="ticket-details">
+
+                <div class="ticket-box gold">
+
+                    <i class="fa-solid fa-ticket-simple"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Group (5)</h4>
+
+                    <small>ID:TKT-1005</small>
+
+                </div>
+
+            </div>
+
+        </td>
+
+        <td>
+
+            <div class="event-details">
+
+                <strong>Food & Drinks Festival</strong>
+
+                <small>28 Sep 2026</small>
+
+            </div>
+
+        </td>
+
+        <td>₦70,000</td>
+
+        <td>40</td>
+
+        <td>10</td>
+
+        <td>
+
+            <span class="status active">
+
+                Active
+
+            </span>
+
+        </td>
+
+        <td>
+
+            <div class="table-actions">
+
+                <button class="action-btn" aria-label="Edit">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="action-btn" aria-label="Duplicate">
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+
+                <button class="action-btn" aria-label="More Options">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+
+            </div>
+
+        </td>
+
+    </tr>
+
+
+    </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- Footer
+             (Pagination comes later) -->
+
+        <div class="table-footer">
+            <!-- ==========================================
+            TABLE FOOTER
+=========================================== -->
+
+<div class="table-footer">
+
+    <!-- Left Side -->
+    <div class="table-info">
+
+        Showing 1 to 5 of 18 ticket types
+
+    </div>
+
+    <!-- Right Side -->
+    <nav class="pagination" aria-label="Table Pagination">
+
+        <!-- Previous -->
+        <button
+            class="page-btn"
+            aria-label="Previous Page"
+            title="Previous Page">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </button>
+
+        <!-- Page Numbers -->
+
+        <button class="page-btn active-page">1</button>
+
+        <button class="page-btn">2</button>
+
+        <button class="page-btn">3</button>
+
+        <button class="page-btn">4</button>
+
+        <!-- Next -->
+
+        <button
+            class="page-btn"
+            aria-label="Next Page"
+            title="Next Page">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </button>
+
+    </nav>
+
+</div>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- Main Content Ends  -->
+
+</body>
+</html>
