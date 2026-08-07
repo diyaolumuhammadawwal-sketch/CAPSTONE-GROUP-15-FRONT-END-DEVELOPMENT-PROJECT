@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextTicket Dashboard</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Phosphor Icons -->
+    <link rel="stylesheet"
+    href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+           <img src="https://i.ibb.co/tpN7q6vw/Nex-Ticket-4-2.png" alt="Nex Ticket 4 (2)" border="0"></a>
+            <h2>NextTicket</h2>
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">
+                <i class="ph ph-squares-four"></i>
+                Dashboard
+            </li>
+
+            <li>
+                <i class="ph ph-calendar"></i>
+                Events
+            </li>
+
+            <li>All Events</li>
+            <li>Create Event</li>
+            <li>Categories</li>
+            <li>Venues</li>
+
+            <li>
+                <i class="ph ph-ticket"></i>
+                Tickets
+            </li>
+
+            <li>
+                <i class="ph ph-receipt"></i>
+                Orders
+            </li>
+
+            <li>
+                <i class="ph ph-users"></i>
+                Attendees
+            </li>
+
+            <li>
+                <i class="ph ph-chart-line-up"></i>
+                Analytics
+            </li>
+
+            <li>
+                <i class="ph ph-megaphone"></i>
+                Marketing
+            </li>
+
+            <li>
+                <i class="ph ph-file-text"></i>
+                Reports
+            </li>
+
+            <li>
+                <i class="ph ph-gear-six"></i>
+                Settings
+            </li>
+
+        </ul>
+
+        <div class="quick-actions">
+
+          <button  <h3>Quick Actions</h3>
+
+            <button>
+                <i class="ph ph-plus-circle"></i>
+                Create Event
+            </button>
+
+            <button>
+                <i class="ph ph-qr-code"></i>
+                Scan QR Code
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- ================= Main Content ================= -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header class="topbar">
+
+            <input
+            type="text"
+            placeholder="Search events, users...">
+
+            <div class="top-icons">
+
+                <i class="ph ph-bell"></i>
+
+                <i class="ph ph-chat-circle"></i>
+
+                <i class="ph ph-question"></i>
+
+                <div class="avatar">
+                    ON
+                </div>
+
+                <span class="organizer-name">
+                    Organizer Name
+                </span>
+
+                <i class="ph ph-caret-down"></i>
+
+            </div>
+
+        </header>
+
+        <!-- Dashboard Title -->
+
+        <section class="dashboard-title">
+
+            <div>
+
+                <h1>Event Management</h1>
+
+                <p>
+                    View, manage and organize all your events.
+                </p>
+
+            </div>
+
+            <button class="new-event">
+
+                <i class="ph ph-plus"></i>
+
+                New Event
+
+            </button>
+
+        </section>
+
+        <!-- Statistics Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <div class="icon yellow">
+                    <i class="ph ph-ticket"></i>
+                </div>
+
+                <div>
+
+                    <h4>Total Events</h4>
+
+                    <h2>24</h2>
+
+                    <small>No change</small>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon green">
+                    <i class="ph ph-check-circle"></i>
+                </div>
+
+                <div>
+
+                    <h4>Published</h4>
+
+                    <h2>14</h2>
+
+                    <small>11% vs last 30 days</small>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon blue">
+                    <i class="ph ph-clock"></i>
+                </div>
+
+                <div>
+
+                    <h4>Draft</h4>
+
+                    <h2>6</h2>
+
+                    <small>vs last 30 days</small>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon red">
+                    <i class="ph ph-x-circle"></i>
+                </div>
+
+                <div>
+
+                    <h4>Cancelled</h4>
+
+                    <h2>4</h2>
+
+                    <small>vs last 30 days</small>
+
+                </div>
+
+            </div>
+
+        </section>
+<!-- Search & Filters -->
+
+        <section class="filters">
+
+            <input
+                type="text"
+                placeholder="Search event, organizer, venue...">
+
+            <select>
+                <option>All Status</option>
+                <option>Published</option>
+                <option>Draft</option>
+                <option>Cancelled</option>
+            </select>
+
+            <select>
+                <option>All Categories</option>
+                <option>Music</option>
+                <option>Conference</option>
+                <option>Comedy</option>
+            </select>
+
+            <select>
+                <option>All Venues</option>
+                <option>Eko Convention Centre</option>
+                <option>Landmark Centre</option>
+            </select>
+
+            <button class="export-btn">
+                <i class="ph ph-download-simple"></i>
+                Export
+            </button>
+
+        </section>
+
+        <!-- Events Table -->
+
+        <section class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Event</th>
+                        <th>Date</th>
+                        <th>Venue</th>
+                        <th>Category</th>
+                        <th>Ticket Sales</th>
+                        <th>Revenue</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td class="event-name">
+
+                            <img src="https://i.ibb.co/J6zH0pF/Rectangle-214.png" alt="Rectangle 214" border="0"></a>
+
+                            <div>
+                                <h4>Afro Beats Live Concert</h4>
+                                <small>Lagos</small>
+                            </div>
+
+                        </td>
+
+                        <td>24 Aug 2026<br>7:00 PM</td>
+
+                        <td>Eko Convention Centre</td>
+
+                        <td>Music</td>
+
+                        <td>350 / 600</td>
+
+                        <td>₦1,250,000</td>
+
+                        <td>
+                            <span class="published">
+                                Published
+                            </span>
+                        </td>
+
+                        <td>
+
+                            <i class="ph ph-eye"></i>
+
+                            <i class="ph ph-dots-three-vertical"></i>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td class="event-name">
+
+                            <img src="https://i.ibb.co/RTy9fLCP/Rectangle-214-1.png" alt="Rectangle 214 (1)" border="0"></a>"
+                                <h4>Tech Innovators Summit</h4>
+                                <small>Lagos</small>
+                            </div>
+
+                        </td>
+
+                        <td>05 Sep 2026<br>10:00 AM</td>
+
+                        <td>Landmark Centre</td>
+
+                        <td>Conference</td>
+
+                        <td>310 / 800</td>
+
+                        <td>₦2,010,000</td>
+
+                        <td>
+
+                            <span class="published">
+                                Published
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <i class="ph ph-eye"></i>
+
+                            <i class="ph ph-dots-three-vertical"></i>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td class="event-name">
+
+                            <img src="https://i.ibb.co/chVvWw0s/Rectangle-214-2.png" alt="Rectangle 214 (2)" border="0"></a>
+
+                            <div>
+                                <h4>Food & Drinks Festival</h4>
+                                <small>Ibadan</small>
+                            </div>
+
+                        </td>
+
+                        <td>12 Sep 2026<br>12:00 PM</td>
+
+                        <td>Maryland Park</td>
+
+                        <td>Festival</td>
+
+                        <td>180 / 400</td>
+
+                        <td>₦750,000</td>
+
+                        <td>
+
+                            <span class="draft">
+                                Draft
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <i class="ph ph-eye"></i>
+
+                            <i class="ph ph-dots-three-vertical"></i>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td class="event-name">
+
+                            <img src="https://i.ibb.co/CK2tt2rK/Rectangle-214-5.png" alt="Rectangle 214 (5)" border="0"></a>
+
+                            <div>
+
+                                <h4>Comedy Night Live</h4>
+
+                                <small>Abuja</small>
+
+                            </div>
+
+                        </td>
+
+                        <td>18 Sep 2026<br>6:00 PM</td>
+
+                        <td>Terra Kulture</td>
+
+                        <td>Comedy</td>
+
+                        <td>120 / 300</td>
+
+                        <td>₦460,000</td>
+
+                        <td>
+
+                            <span class="draft">
+                                Draft
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <i class="ph ph-eye"></i>
+
+                            <i class="ph ph-dots-three-vertical"></i>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td class="event-name">
+
+                            <img src="https://i.ibb.co/cKV0GNz6/Rectangle-214-8.png" alt="Rectangle 214 (8)" border="0"></a>
+                            <div>
+
+                                <h4>Startup Pitch Night</h4>
+
+                                <small>Abuja</small>
+
+                            </div>
+
+                        </td>
+
+                        <td>28 Sep 2026<br>4:00 PM</td>
+
+                        <td>Co-Creation Hub</td>
+
+                        <td>Conference</td>
+
+                        <td>--</td>
+
+                        <td>--</td>
+
+                        <td>
+
+                            <span class="cancelled">
+                                Cancelled
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <i class="ph ph-eye"></i>
+
+                            <i class="ph ph-dots-three-vertical"></i>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Pagination -->
+
+        <div class="pagination">
+
+            <button>&lt;</button>
+
+            <button class="active-page">1</button>
+
+            <button>2</button>
+
+            <button>3</button>
+
+            <button>&gt;</button>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
