@@ -10,6 +10,26 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- External CSS stylesheet -->
     <link rel="stylesheet" href="ProjectB.css">
+    <style>
+        /* Status message styling */
+        .status-message {
+            padding: 0.75rem 1rem;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+            display: none;
+        }
+        .status-message.error {
+            background-color: #fde8e8;
+            color: #9b1c1c;
+            border: 1px solid #f8b4b4;
+        }
+        .status-message.success {
+            background-color: #def7ec;
+            color: #03543f;
+            border: 1px solid #84e1bc;
+        }
+    </style>
 </head>
 <body>
 
@@ -28,17 +48,20 @@
                 <h2 class="form-title">Forgot Password?</h2>
                 <p class="form-subtitle">Enter your email address and we'll<br>send you a reset link.</p>
 
-                <form action="#" method="POST">
+                <!-- Dynamic Status Message Box -->
+                <div id="statusMessage" class="status-message"></div>
+
+                <form id="forgotPasswordForm" action="#" method="POST" novalidate>
                     <!-- Single Email Input -->
                     <div class="input-group">
                         <svg class="icon icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                             <polyline points="22,6 12,13 2,6"></polyline>
                         </svg>
-                        <input type="email" id="emailInput" placeholder="Email Address" required>
+                        <input type="email" id="emailInput" placeholder="Email Address" required autocomplete="email">
                     </div>
 
-                    <button type="submit" class="submit-btn">Send Reset Link</button>
+                    <button type="submit" id="submitBtn" class="submit-btn">Send Reset Link</button>
                 </form>
 
                 <div class="back-link-container">
@@ -54,37 +77,96 @@
 
     <!-- 2. Inline JS driver for the Forgot Password Request -->
     <script>
-      document.addEventListener('DOMContentLoaded', () => {
-        const form = document.querySelector('form');
-        const emailInput = document.getElementById('emailInput');
-        const submitBtn = document.querySelector('.submit-btn');
+        // Fallback API Driver if api.js fails or is missing
+        if (typeof window.apiRequest !== 'function') {
+            window.API_BASE_URL = window.API_BASE_URL || 'http://localhost:5000';
 
-        form.addEventListener('submit', async (e) => {
-          e.preventDefault(); // Stop the page from reloading
+            window.apiRequest = async function(endpoint, method = 'GET', body = null) {
+                const token = localStorage.getItem('authToken');
+                const headers = {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                };
 
-          const originalBtnText = submitBtn.textContent;
-          submitBtn.textContent = "Sending...";
-          submitBtn.disabled = true;
+                if (token) {
+                    headers['Authorization'] = `Bearer ${token}`;
+                }
 
-          const payload = {
-             email: emailInput.value
-          };
+                const config = {
+                    method: method.toUpperCase(),
+                    headers: headers
+                };
 
-          // Sends request to backend's forgot-password endpoint using your api.js engine
-          const response = await apiRequest('/api/v1/auth/forgot-password', 'POST', payload);
+                if (body && (method === 'POST' || method === 'PUT' || method === 'PATCH')) {
+                    config.body = JSON.stringify(body);
+                }
 
-          if (response) {
-            alert("Success! Check your email inbox for the reset link.");
-            emailInput.value = ""; 
-          } else {
-            alert("Failed to send the reset link. Please check the email and try again.");
-          }
-          
-          submitBtn.textContent = originalBtnText;
-          submitBtn.disabled = false;
+                const response = await fetch(`${window.API_BASE_URL}${endpoint}`, config);
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.message || data.error || 'Request failed');
+                }
+
+                return data;
+            };
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('forgotPasswordForm');
+            const emailInput = document.getElementById('emailInput');
+            const submitBtn = document.getElementById('submitBtn');
+            const statusMessage = document.getElementById('statusMessage');
+
+            function showStatus(text, type = 'error') {
+                statusMessage.textContent = text;
+                statusMessage.className = `status-message ${type}`;
+                statusMessage.style.display = 'block';
+            }
+
+            function clearStatus() {
+                statusMessage.style.display = 'none';
+                statusMessage.textContent = '';
+            }
+
+            if (form) {
+                form.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    clearStatus();
+
+                    const email = emailInput.value.trim().toLowerCase();
+
+                    if (!email) {
+                        showStatus('Please enter your email address.');
+                        return;
+                    }
+
+                    const originalBtnText = submitBtn.textContent;
+                    submitBtn.textContent = "Sending link...";
+                    submitBtn.disabled = true;
+
+                    try {
+                        // Sends POST request to /api/v1/auth/forgot-password
+                        const response = await apiRequest('/api/v1/auth/forgot-password', 'POST', { email });
+
+                        showStatus(
+                            response.message || "Reset link sent! Please check your email inbox.",
+                            'success'
+                        );
+                        emailInput.value = "";
+
+                    } catch (err) {
+                        console.error('Forgot Password error:', err);
+                        showStatus(err.message || "Failed to send reset link. Please verify your email and try again.");
+                    } finally {
+                        submitBtn.textContent = originalBtnText;
+                        submitBtn.disabled = false;
+                    }
+                });
+            }
         });
-      });
     </script>
 
 </body>
-</html>
+    </html>
+    
