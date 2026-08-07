@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Check-in - NexTicket</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons (Web version) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Your Stylesheet -->
+    <link rel="stylesheet" href="ProjectC.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        
+        <!-- Left: Logo -->
+        <div class="logo-container">
+            <img src="https://i.ibb.co/MDntWjX7/f153002366fc9f888e0fd9008ffa810ae4d40fad.png" alt="Company Logo" class="logo">
+            <span class="brand-text">NexTicket</span>
+        </div>
+
+        <!-- Middle: Search Box -->
+        <div class="search-container">
+            <i class="ph ph-magnifying-glass search-icon"></i>
+            <input type="text" placeholder="search events, attendee, orders..." class="search-input">
+        </div>
+
+        <!-- Right: Actions Group -->
+        <div class="action-group">
+            
+            <div class="icons-group">
+                <div class="icon-wrapper">
+                    <i class="ph ph-bell"></i>
+                    <span class="notification-badge">6</span>
+                </div>
+                <i class="ph ph-envelope-simple"></i>
+                <i class="ph ph-question"></i>
+            </div>
+
+            <div class="organizer-profile">
+                <div class="avatar">ON</div>
+                <div class="organizer-info">
+                    <span class="organizer-name">Organizer Name</span>
+                    <i class="ph ph-caret-down"></i>
+                </div>
+            </div>
+            
+        </div>
+        
+    </header>
+
+    <!-- DASHBOARD WRAPPER -->
+    <div class="dashboard-body">
+
+        <!-- SIDEBAR MENU -->
+        <aside class="sidebar-container">
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item">
+                    <img src="https://i.ibb.co/hFZ08vNN/Vector-3.png" alt="Dashboard Icon">
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-calendar-blank"></i>
+                    <span>Events</span>
+                    <i class="ph ph-caret-down nav-caret"></i>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-ticket"></i>
+                    <span>Tickets</span>
+                    <i class="ph ph-caret-down nav-caret"></i>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-receipt"></i>
+                    <span>Orders</span>
+                    <i class="ph ph-caret-down nav-caret"></i>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-users"></i>
+                    <span>Attendees</span>
+                    <i class="ph ph-caret-down nav-caret"></i>
+                </a>
+                <a href="#" class="nav-item active has-submenu">
+                    <i class="ph ph-qr-code"></i>
+                    <span>QR Check-in</span>
+                    <i class="ph ph-caret-up nav-caret"></i>
+                </a>
+                <div class="sub-menu">
+                    <a href="#" class="sub-item active">Scanner</a>
+                    <a href="#" class="sub-item active">Manual Check-in</a>
+                </div>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-chart-line-up"></i>
+                    <span>Analytics</span>
+                    <i class="ph ph-caret-down nav-caret"></i>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-megaphone"></i>
+                    <span>Marketing</span>
+                    <i class="ph ph-caret-down nav-caret"></i>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-file-text"></i>
+                    <span>Reports</span>
+                    <i class="ph ph-caret-down nav-caret"></i>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-gear"></i>
+                    <span>Settings</span>
+                    <i class="ph ph-caret-down nav-caret"></i>
+                </a>
+            </nav>
+
+            <div class="quick-actions-box">
+                <div class="quick-actions-header">
+                    <div class="qa-title-wrap">
+                        <img src="https://i.ibb.co/nNnTQvq2/ix-electrical-energy-filled.png" alt="Quick Actions Icon">
+                        <span>Quick Actions</span>
+                    </div>
+                    <i class="ph ph-caret-up"></i>
+                </div>
+                <button class="action-btn">
+                    <i class="ph ph-plus-circle"></i>
+                    <span>Create Event</span>
+                </button>
+                <button class="action-btn">
+                    <i class="ph ph-qr-code"></i>
+                    <span>Scan QR Code</span>
+                </button>
+                <button class="action-btn">
+                    <i class="ph ph-paper-plane-tilt"></i>
+                    <span>Send Email</span>
+                </button>
+                <button class="action-btn">
+                    <i class="ph ph-arrow-counter-clockwise"></i>
+                    <span>View Order</span>
+                </button>
+            </div>
+        </aside>
+          
+        <!-- MAIN CONTENT AREA -->
+        <main class="main-content">
+            <!-- Section Header -->
+            <div class="section-header">
+                <div class="header-titles">
+                    <h1 class="page-title">QR Check-in</h1>
+                    <p class="page-subtitle">Scan attendee QR code to check them in quickly.</p>
+                </div>
+                <div class="header-filters-group">
+                    <div class="filter-dropdown-btn">
+                        <i class="ph ph-plus"></i>
+                        <span>All Events</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <div class="filter-dropdown-btn">
+                        <i class="ph ph-plus"></i>
+                        <span>All Ticket Types</span>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                    <button class="secondary-action-btn">
+                        <i class="ph ph-gear"></i>
+                        <span>Check-in Settings</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Top Grid: Scanner Left, Table Right -->
+            <div class="checkin-top-grid">
+              
+                <!-- LEFT COLUMN -->
+                <div class="left-column">
+                    <!-- QR Scanner Panel -->
+                    <div class="panel-card scanner-panel">
+                        <h2 class="panel-title mb-16">QR Scanner</h2>
+                        
+                        <div class="scanner-box">
+                            <div class="corner top-left"></div>
+                            <div class="corner top-right"></div>
+                            <div class="corner bottom-left"></div>
+                            <div class="corner bottom-right"></div>
+                            
+                            <div class="scanner-content">
+                                <i class="ph ph-qr-code scanner-graphic"></i>
+                                <p class="scanner-instruction">Position QR code within the frame to scan</p>
+                            </div>
+                        </div>
+
+                        <div class="scanner-controls">
+                            <button class="control-btn">
+                                <i class="ph ph-sun"></i>
+                                <span>Toggle Light</span>
+                            </button>
+                            <button class="control-btn">
+                                <i class="ph ph-camera"></i>
+                                <span>Switch camera</span>
+                            </button>
+                        </div>
+                    </div> <!-- /scanner-panel -->
+
+                    <!-- Successful Scan Feedback Card -->
+                    <div class="success-feedback-card mt-16">
+                        <div class="feedback-left">
+                            <div class="avatar-small bg-yellow">JD</div>
+                            <div class="feedback-info">
+                                <span class="buyer-name-inline">John Doe <span class="ticket-badge-inline">VIP</span></span>
+                                <span class="order-subtext">Order ID: ORD-10025</span>
+                                <span class="event-subtext">Afro Beats Live Concert</span>
+                            </div>
+                        </div>
+                        <div class="feedback-right">
+                            <div class="success-badge-pill">
+                                <i class="ph ph-check-circle"></i>
+                                <div>
+                                    <span class="status-main">Checked-in</span>
+                                    <span class="status-sub">Successfully</span>
+                                </div>
+                            </div>
+                            <span class="scan-timestamp">24 Aug 2026, 7:25PM</span>
+                        </div>
+                    </div> <!-- /success-feedback-card -->
+                </div> <!-- /left-column -->
+
+                <!-- RIGHT COLUMN -->
+                <div class="right-column">
+                    <!-- Recent Check-ins Table Panel -->
+                    <div class="panel-card checkin-table-panel">
+                        <div class="panel-header-flex">
+                            <h2 class="panel-title">Recent Check-ins</h2>
+                            <button class="outline-btn">View All Attendees</button>
+                        </div>
+                        
+                        <div class="table-container">
+                            <table class="sales-table">
+                                <thead>
+                                    <tr>
+                                        <th>Attendees</th>
+                                        <th>Event</th>
+                                        <th>Ticket Type</th>
+                                        <th>Checked-in Time</th>
+                                        <th>Checked-in by</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="table-buyer">
+                                                <div class="avatar-small bg-yellow">JD</div>
+                                                <div class="buyer-stack">
+                                                    <span class="buyer-name">John Doe</span>
+                                                    <span class="buyer-email">john.doe@gmail.com</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Afro Beats Live Concert</td>
+                                        <td><span class="ticket-text">VIP</span></td>
+                                        <td>
+                                            <div class="time-stack">
+                                                <span class="date-val">24 Aug 2026</span>
+                                                <span class="time-val">7:25 PM</span>
+                                            </div>
+                                        </td>
+                                        <td>Mary Admin</td>
+                                        <td><i class="ph ph-dots-three-vertical action-dots"></i></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="table-buyer">
+                                                <div class="avatar-small bg-grey">JS</div>
+                                                <div class="buyer-stack">
+                                                    <span class="buyer-name">Jane Smith</span>
+                                                    <span class="buyer-email">jane.smith@gmail.com</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Tech Innovative Summit</td>
+                                        <td><span class="ticket-text">Standard</span></td>
+                                        <td>
+                                            <div class="time-stack">
+                                                <span class="date-val">05 Sep 2026</span>
+                                                <span class="time-val">7:30 PM</span>
+                                            </div>
+                                        </td>
+                                        <td>Mary Admin</td>
+                                        <td><i class="ph ph-dots-three-vertical action-dots"></i></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="table-buyer">
+                                                <div class="avatar-small bg-pink">MJ</div>
+                                                <div class="buyer-stack">
+                                                    <span class="buyer-name">Michael Johnson</span>
+                                                    <span class="buyer-email">michael.j@gmail.com</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Food & Drinks Festival</td>
+                                        <td><span class="ticket-text">Standard</span></td>
+                                        <td>
+                                            <div class="time-stack">
+                                                <span class="date-val">12 Sep 2026</span>
+                                                <span class="time-val">12:45 PM</span>
+                                            </div>
+                                        </td>
+                                        <td>Mary Admin</td>
+                                        <td><i class="ph ph-dots-three-vertical action-dots"></i></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="table-buyer">
+                                                <div class="avatar-small bg-purple">ED</div>
+                                                <div class="buyer-stack">
+                                                    <span class="buyer-name">Emily Davis</span>
+                                                    <span class="buyer-email">emily.d@gmail.com</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Afro Beats Live Concert</td>
+                                        <td><span class="ticket-text">VIP</span></td>
+                                        <td>
+                                            <div class="time-stack">
+                                                <span class="date-val">24 Aug 2026</span>
+                                                <span class="time-val">7:28 PM</span>
+                                            </div>
+                                        </td>
+                                        <td>Mary Admin</td>
+                                        <td><i class="ph ph-dots-three-vertical action-dots"></i></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="table-buyer">
+                                                <div class="avatar-small bg-cyan">DW</div>
+                                                <div class="buyer-stack">
+                                                    <span class="buyer-name">David Wilson</span>
+                                                    <span class="buyer-email">david.w@gmail.com</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Comedy Night Live</td>
+                                        <td><span class="ticket-text">Regular</span></td>
+                                        <td>
+                                            <div class="time-stack">
+                                                <span class="date-val">18 Sep 2026</span>
+                                                <span class="time-val">6:06 PM</span>
+                                            </div>
+                                        </td>
+                                        <td>Mary Admin</td>
+                                        <td><i class="ph ph-dots-three-vertical action-dots"></i></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div> <!-- /table-container -->
+                    </div> <!-- /checkin-table-panel -->
+                </div> <!-- /right-column -->
+            </div> <!-- /checkin-top-grid -->
+            
+            <!-- Load More Container standing completely on its own outside the grid -->
+            <div class="load-more-container mt-20">
+                <button class="load-more-btn">Load More</button>
+            </div>
+
+<!-- Bottom Panel: Manual Check-in (Independent Classes) -->
+<div class="manual-panel">
+    <h2 class="manual-title-text">Manual Check-in</h2>
+    <p class="manual-subtitle-text">Search for an order or attendee and check them in manually.</p>
+    
+    <div class="manual-row">
+        <div class="manual-search-box">
+            <i class="ph ph-magnifying-glass manual-search-icon"></i>
+            <input type="text" placeholder="search by order ID, name, email or phone number..." class="manual-search-field">
+        </div>
+
+        <div class="manual-dropdown-box">
+            <span class="manual-dropdown-text">All Events</span>
+            <i class="ph ph-caret-down manual-dropdown-icon"></i>
+        </div>
+
+        <button class="manual-submit-btn">Check-in Attendee</button>
+    </div>
+</div>
+
+        </main>
+    </div> <!-- /dashboard-body -->
+
+</body>
+</html>

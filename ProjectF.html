@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexTicket - Search Results (Dark Mode)</title>
+    <link rel="stylesheet" href="ProjectF.css">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="https://i.ibb.co/MDntWjX7/f153002366fc9f888e0fd9008ffa810ae4d40fad.png" alt="NexTicket Logo" class="logo-img">
+            </div>
+            
+            <nav class="nav-links">
+                <a href="#" class="active">Home</a>
+                <a href="#">Browse Events</a>
+                <a href="#">Categories</a>
+                <a href="#">Saved Event</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="nav-search-btn">
+                    <i class="ph ph-magnifying-glass"></i> Search
+                </button>
+                <div class="user-profile">
+                    <img src="https://i.ibb.co/gM2KgnQQ/Frame-503-1.png" alt="Profile Avatar" class="profile-avatar">
+                    <span class="user-name" id="userNameDisplay">Adaeze</span>
+                    <i class="ph ph-caret-down"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        
+        <!-- Search and Filter Bar -->
+        <form class="search-filter-section" id="searchFilterForm">
+            <div class="search-input-wrapper">
+                <i class="ph ph-magnifying-glass search-icon"></i>
+                <input type="text" id="mainSearchInput" value="Music Concert Lagos">
+                <i class="ph ph-x clear-icon" id="clearSearch"></i>
+            </div>
+            <button type="button" class="filter-btn">
+                <i class="ph ph-sliders-horizontal"></i> Filters
+            </button>
+        </form>
+
+        <!-- Results Header & Controls -->
+        <div class="results-header-section">
+            <h1 class="page-title">Search Result</h1>
+            
+            <div class="results-toolbar">
+                <p class="results-count">Showing <span class="highlight-yellow" id="resultsCount">128</span> result for <span class="highlight-yellow" id="queryDisplay">“Music concert Lagos”</span></p>
+                
+                <div class="controls-group">
+                    <div class="view-toggle">
+                        <span class="control-label">View:</span>
+                        <button class="view-btn active" data-view="grid"><i class="ph ph-squares-four"></i></button>
+                        <button class="view-btn" data-view="list"><i class="ph ph-list-dashes"></i></button>
+                    </div>
+                    
+                    <!-- Sort Dropdown Controls -->
+                    <div class="sort-dropdown">
+                        <span class="control-label">Sort by:</span>
+                        <div class="custom-select active" id="sortDropdownToggle">
+                            <span id="selectedSortLabel">Newest First</span>
+                            <i class="ph ph-caret-up"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Top Section Layout: 4 Images + Inline Dropdown Menu -->
+        <div class="top-row-layout">
+            
+            <!-- 4 Cards Grid Wrapper -->
+            <div class="top-four-cards" id="topFourGrid">
+                
+                <!-- Card 1 -->
+                <div class="event-card" data-id="1">
+                    <div class="card-img-wrapper">
+                        <img src="https://i.ibb.co/r1rFbWD/1786052801440.png" alt="Wizkid Live in Lagos" class="event-card-img">
+                        <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                    </div>
+                    <div class="card-details">
+                        <h3 class="event-title">Wizkid Live in Lagos</h3>
+                        <div class="event-info">
+                            <p><i class="ph ph-calendar-blank"></i> Sat, 25, May 2026 - 7:00pm</p>
+                            <p><i class="ph ph-map-pin"></i> Eko Convention Center, Lagos</p>
+                        </div>
+                        <div class="card-bottom">
+                            <div class="price-rating">
+                                <span class="price">₦25,000</span>
+                                <span class="rating"><i class="ph ph-star-fill"></i> 4.8 (320)</span>
+                            </div>
+                            <button class="buy-btn">Buy Ticket</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="event-card" data-id="2">
+                    <div class="card-img-wrapper">
+                        <img src="https://i.ibb.co/cKs5jBHr/1786052842559.png" alt="Davido Timeless Concert" class="event-card-img">
+                        <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                    </div>
+                    <div class="card-details">
+                        <h3 class="event-title">Davido Timeless Concert</h3>
+                        <div class="event-info">
+                            <p><i class="ph ph-calendar-blank"></i> Sun, 26, May 2026 - 6:00pm</p>
+                            <p><i class="ph ph-map-pin"></i> Tafawa Balewa Square, Lagos</p>
+                        </div>
+                        <div class="card-bottom">
+                            <div class="price-rating">
+                                <span class="price">₦20,000</span>
+                                <span class="rating"><i class="ph ph-star-fill"></i> 4.8 (320)</span>
+                            </div>
+                            <button class="buy-btn">Buy Ticket</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="event-card" data-id="3">
+                    <div class="card-img-wrapper">
+                        <img src="https://i.ibb.co/v6kN47h3/1786052880401.png" alt="Burna Boy Live" class="event-card-img">
+                        <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                    </div>
+                    <div class="card-details">
+                        <h3 class="event-title">Burna Boy Live</h3>
+                        <div class="event-info">
+                            <p><i class="ph ph-calendar-blank"></i> Fri, 31 May 2026 - 8:00 PM</p>
+                            <p><i class="ph ph-map-pin"></i> Eko Atlantic City, Lagos</p>
+                        </div>
+                        <div class="card-bottom">
+                            <div class="price-rating">
+                                <span class="price">₦30,000</span>
+                                <span class="rating"><i class="ph ph-star-fill"></i> 4.8 (320)</span>
+                            </div>
+                            <button class="buy-btn">Buy Ticket</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="event-card" data-id="4">
+                    <div class="card-img-wrapper">
+                        <img src="https://i.ibb.co/tpWZwP8Y/1786052930724.png" alt="Asake Live in Concert" class="event-card-img">
+                        <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                    </div>
+                    <div class="card-details">
+                        <h3 class="event-title">Asake Live in Concert</h3>
+                        <div class="event-info">
+                            <p><i class="ph ph-calendar-blank"></i> Sat, 1 Jun 2026 - 7:00 PM</p>
+                            <p><i class="ph ph-map-pin"></i> Landmark Centre, Lagos</p>
+                        </div>
+                        <div class="card-bottom">
+                            <div class="price-rating">
+                                <span class="price">₦18,000</span>
+                                <span class="rating"><i class="ph ph-star-fill"></i> 4.8 (320)</span>
+                            </div>
+                            <button class="buy-btn">Buy Ticket</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Static Inline Sort Dropdown Container -->
+            <div class="inline-dropdown-container" id="inlineDropdownContainer">
+                <div class="dropdown-menu-static" id="sortOptionsList">
+                    <div class="dropdown-item active" data-sort="newest">
+                        <span>Newest First</span>
+                        <i class="ph ph-check"></i>
+                    </div>
+                    <div class="dropdown-item" data-sort="popular">Popular</div>
+                    <div class="dropdown-item" data-sort="price-low">Price: Low to High</div>
+                    <div class="dropdown-item" data-sort="price-high">Price: High to Low</div>
+                    <div class="dropdown-item" data-sort="date-soonest">Date: Soonest</div>
+                    <div class="dropdown-item" data-sort="date-latest">Date: Latest</div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Remaining 4 Event Cards Grid -->
+        <div class="event-grid bottom-row" id="bottomRowGrid">
+            
+            <!-- Card 5 -->
+            <div class="event-card" data-id="5">
+                <div class="card-img-wrapper">
+                    <img src="https://i.ibb.co/GfygPq7P/1786052970207.png" alt="Lagos Music Fiesta" class="event-card-img">
+                    <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                </div>
+                <div class="card-details">
+                    <h3 class="event-title">Lagos Music Fiesta</h3>
+                    <div class="event-info">
+                        <p><i class="ph ph-calendar-blank"></i> Sun, 2 Jun 2026 - 4:00 PM</p>
+                        <p><i class="ph ph-map-pin"></i> Muri Okunola Park, Lagos</p>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="price-rating">
+                            <span class="price">₦10,000</span>
+                            <span class="rating"><i class="ph ph-star-fill"></i> 4.5 (180)</span>
+                        </div>
+                        <button class="buy-btn">Buy Ticket</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="event-card" data-id="6">
+                <div class="card-img-wrapper">
+                    <img src="https://i.ibb.co/Y70vLRkj/1786053875677.png" alt="Rema HEIS Tour" class="event-card-img">
+                    <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                </div>
+                <div class="card-details">
+                    <h3 class="event-title">Rema HEIS Tour</h3>
+                    <div class="event-info">
+                        <p><i class="ph ph-calendar-blank"></i> Fri, 7 Jun 2026 - 7:30 PM</p>
+                        <p><i class="ph ph-map-pin"></i> Eko Convention Center, Lagos</p>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="price-rating">
+                            <span class="price">₦22,000</span>
+                            <span class="rating"><i class="ph ph-star-fill"></i> 4.8 (290)</span>
+                        </div>
+                        <button class="buy-btn">Buy Ticket</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="event-card" data-id="7">
+                <div class="card-img-wrapper">
+                    <img src="https://i.ibb.co/7xXgGnp7/1786053894077.png" alt="A Night of Acoustic Lagos" class="event-card-img">
+                    <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                </div>
+                <div class="card-details">
+                    <h3 class="event-title">A Night of Acoustic Lagos</h3>
+                    <div class="event-info">
+                        <p><i class="ph ph-calendar-blank"></i> Sat, 29 Jun 2026 - 10:00 AM</p>
+                        <p><i class="ph ph-map-pin"></i> Eko Hotel, Lagos</p>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="price-rating">
+                            <span class="price">₦5,000</span>
+                            <span class="rating"><i class="ph ph-star-fill"></i> 4.4 (150)</span>
+                        </div>
+                        <button class="buy-btn">Buy Ticket</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="event-card" data-id="8">
+                <div class="card-img-wrapper">
+                    <img src="https://i.ibb.co/1YLnkgG5/1786053886961.png" alt="DJ Spinall Live Set" class="event-card-img">
+                    <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                </div>
+                <div class="card-details">
+                    <h3 class="event-title">DJ Spinall Live Set</h3>
+                    <div class="event-info">
+                        <p><i class="ph ph-calendar-blank"></i> Sun, 9 Jun 2026 - 5:00 PM</p>
+                        <p><i class="ph ph-map-pin"></i> Harbour Point, Lagos</p>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="price-rating">
+                            <span class="price">₦15,000</span>
+                            <span class="rating"><i class="ph ph-star-fill"></i> 4.6 (190)</span>
+                        </div>
+                        <button class="buy-btn">Buy Ticket</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <button class="page-nav-btn"><i class="ph ph-caret-left"></i> Previous</button>
+            <button class="page-num active">1</button>
+            <button class="page-num">2</button>
+            <button class="page-num">3</button>
+            <button class="page-num">4</button>
+            <button class="page-num">5</button>
+            <span class="page-dots">...</span>
+            <button class="page-num">13</button>
+            <button class="page-nav-btn">Next <i class="ph ph-caret-right"></i></button>
+        </div>
+
+    </main>
+
+    <!-- API Driver & Complete Integration Script -->
+    <script src="api.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const searchForm = document.getElementById('searchFilterForm');
+            const searchInput = document.getElementById('mainSearchInput');
+            const clearSearchBtn = document.getElementById('clearSearch');
+            const queryDisplay = document.getElementById('queryDisplay');
+            const resultsCount = document.getElementById('resultsCount');
+            const topFourGrid = document.getElementById('topFourGrid');
+            const bottomRowGrid = document.getElementById('bottomRowGrid');
+
+            function renderEvents(events) {
+                if (!Array.isArray(events) || events.length === 0) return;
+
+                const topEvents = events.slice(0, 4);
+                const bottomEvents = events.slice(4, 8);
+
+                if (topEvents.length > 0 && topFourGrid) {
+                    topFourGrid.innerHTML = topEvents.map((event, index) => `
+                        <div class="event-card" data-id="${event.id || index + 1}">
+                            <div class="card-img-wrapper">
+                                <img src="${event.image || ''}" alt="${event.title || 'Event'}" class="event-card-img">
+                                <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                            </div>
+                            <div class="card-details">
+                                <h3 class="event-title">${event.title || 'Untitled Event'}</h3>
+                                <div class="event-info">
+                                    <p><i class="ph ph-calendar-blank"></i> ${event.date || 'TBD'}</p>
+                                    <p><i class="ph ph-map-pin"></i> ${event.location || 'Lagos'}</p>
+                                </div>
+                                <div class="card-bottom">
+                                    <div class="price-rating">
+                                        <span class="price">₦${event.price || '0'}</span>
+                                        <span class="rating"><i class="ph ph-star-fill"></i> ${event.rating || '4.8'} (${event.reviews || '320'})</span>
+                                    </div>
+                                    <button class="buy-btn">Buy Ticket</button>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+
+                if (bottomEvents.length > 0 && bottomRowGrid) {
+                    bottomRowGrid.innerHTML = bottomEvents.map((event, index) => `
+                        <div class="event-card" data-id="${event.id || index + 5}">
+                            <div class="card-img-wrapper">
+                                <img src="${event.image || ''}" alt="${event.title || 'Event'}" class="event-card-img">
+                                <button class="heart-btn"><i class="ph ph-heart"></i></button>
+                            </div>
+                            <div class="card-details">
+                                <h3 class="event-title">${event.title || 'Untitled Event'}</h3>
+                                <div class="event-info">
+                                    <p><i class="ph ph-calendar-blank"></i> ${event.date || 'TBD'}</p>
+                                    <p><i class="ph ph-map-pin"></i> ${event.location || 'Lagos'}</p>
+                                </div>
+                                <div class="card-bottom">
+                                    <div class="price-rating">
+                                        <span class="price">₦${event.price || '0'}</span>
+                                        <span class="rating"><i class="ph ph-star-fill"></i> ${event.rating || '4.8'} (${event.reviews || '320'})</span>
+                                    </div>
+                                    <button class="buy-btn">Buy Ticket</button>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+            }
+
+            async function performSearch(searchTerm, sortBy = 'newest') {
+                try {
+                    const params = new URLSearchParams();
+                    if (searchTerm) params.append('search', searchTerm);
+                    if (sortBy) params.append('sort', sortBy);
+
+                    const endpoint = `/api/v1/events?${params.toString()}`;
+                    const events = await apiRequest(endpoint, 'GET');
+
+                    if (events && Array.isArray(events)) {
+                        resultsCount.textContent = events.length;
+                        queryDisplay.textContent = `“${searchTerm}”`;
+                       

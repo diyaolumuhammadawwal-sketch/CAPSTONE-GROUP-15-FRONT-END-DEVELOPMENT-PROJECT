@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexTicket - Forgot Password</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- External CSS stylesheet -->
+    <link rel="stylesheet" href="ProjectB.css">
+</head>
+<body>
+
+    <div class="page-container">
+        <!-- Left 50% Image Column -->
+        <div class="image-space"></div>
+
+        <!-- Right 50% Form Column -->
+        <div class="form-section">
+            <div class="form-wrapper">
+                
+                <div class="brand-logo">
+                    Nex<span class="highlight">Ticket</span>
+                </div>
+
+                <h2 class="form-title">Forgot Password?</h2>
+                <p class="form-subtitle">Enter your email address and we'll<br>send you a reset link.</p>
+
+                <form action="#" method="POST">
+                    <!-- Single Email Input -->
+                    <div class="input-group">
+                        <svg class="icon icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <input type="email" id="emailInput" placeholder="Email Address" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Reset Link</button>
+                </form>
+
+                <div class="back-link-container">
+                    <a href="login.html" class="back-link">Back to Login</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Link your universal API engine -->
+    <script src="api.js"></script>
+
+    <!-- 2. Inline JS driver for the Forgot Password Request -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const form = document.querySelector('form');
+        const emailInput = document.getElementById('emailInput');
+        const submitBtn = document.querySelector('.submit-btn');
+
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault(); // Stop the page from reloading
+
+          const originalBtnText = submitBtn.textContent;
+          submitBtn.textContent = "Sending...";
+          submitBtn.disabled = true;
+
+          const payload = {
+             email: emailInput.value
+          };
+
+          // Sends request to backend's forgot-password endpoint using your api.js engine
+          const response = await apiRequest('/api/v1/auth/forgot-password', 'POST', payload);
+
+          if (response) {
+            alert("Success! Check your email inbox for the reset link.");
+            emailInput.value = ""; 
+          } else {
+            alert("Failed to send the reset link. Please check the email and try again.");
+          }
+          
+          submitBtn.textContent = originalBtnText;
+          submitBtn.disabled = false;
+        });
+      });
+    </script>
+
+</body>
+</html>

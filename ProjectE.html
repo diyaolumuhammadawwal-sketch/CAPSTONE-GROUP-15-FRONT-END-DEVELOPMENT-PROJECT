@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexTicket - Event Discovery</title>
+    <!-- Phosphor Icons Script -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="ProjectE.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="https://i.ibb.co/MDntWjX7/f153002366fc9f888e0fd9008ffa810ae4d40fad.png" alt="NexTicket Logo" width="32" height="32">
+            <span>NexTicket</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#">Browse Events</a>
+            <a href="#">Categories</a>
+            <a href="#">Saved Event</a>
+            <a href="#">About Us</a>
+        </nav>
+        <div class="nav-actions">
+            <!-- Phosphor: Search -->
+            <i class="ph ph-magnifying-glass icon"></i>
+            <a href="login.html" class="login-btn">Login</a>
+            <button class="primary-btn" id="navSearchBtn">Search</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Events<br>That Inspire YOU</h1>
+            <p>Find the best events around you and book<br>tickets in just a few clicks.</p>
+        </div>
+        
+        <form class="search-bar" id="heroSearchForm">
+            <div class="search-input-group">
+                <!-- Phosphor: Search Input -->
+                <i class="ph ph-magnifying-glass icon text-gray"></i>
+                <input type="text" id="searchInput" placeholder="Search event, categories or locations...">
+            </div>
+            <div class="divider"></div>
+            <div class="search-input-group">
+                <!-- Phosphor: Location Pin -->
+                <i class="ph ph-map-pin icon text-gray"></i>
+                <input type="text" id="locationInput" placeholder="Location">
+            </div>
+            <button type="submit" class="primary-btn search-submit">Search</button>
+        </form>
+    </section>
+
+    <!-- Featured Events -->
+    <section class="section">
+        <h2 class="section-title">Featured Events</h2>
+        <div class="events-grid" id="featuredEventsGrid">
+            
+            <!-- Event Card 1: Music -->
+            <div class="event-card">
+                <div class="card-image">
+                    <img src="https://i.ibb.co/WNhWPCTz/1785947037545.png" alt="Afro Beat live In Concert">
+                    <button class="heart-btn">
+                        <!-- Phosphor: Favorite Heart -->
+                        <i class="ph ph-heart icon-sm"></i>
+                    </button>
+                </div>
+                <div class="card-content">
+                    <h3>Afro Beat live In Concert</h3>
+                    <div class="event-details">
+                        <p>
+                            <!-- Phosphor: Calendar Date -->
+                            <i class="ph ph-calendar-blank icon-sm"></i> 
+                            Sat, 15, Jun 2026 - 7:00pm
+                        </p>
+                        <p>
+                            <!-- Phosphor: Location Pin -->
+                            <i class="ph ph-map-pin icon-sm"></i> 
+                            Eko Convention Center, Lagos
+                        </p>
+                    </div>
+                    <p class="price">From <span>₦5,000</span></p>
+                </div>
+            </div>
+
+            <!-- Event Card 2: Business -->
+            <div class="event-card">
+                <div class="card-image">
+                    <img src="https://i.ibb.co/0RF2rRSF/1785947303007.png" alt="Future of Tech Conference">
+                    <button class="heart-btn">
+                        <i class="ph ph-heart icon-sm"></i>
+                    </button>
+                </div>
+                <div class="card-content">
+                    <h3>Future of Tech Conference</h3>
+                    <div class="event-details">
+                        <p>
+                            <i class="ph ph-calendar-blank icon-sm"></i>
+                            Sat, 15, Jun 2026 - 7:00pm
+                        </p>
+                        <p>
+                            <i class="ph ph-map-pin icon-sm"></i>
+                            Eko Convention Center, Lagos
+                        </p>
+                    </div>
+                    <p class="price">From <span>₦10,000</span></p>
+                </div>
+            </div>
+
+            <!-- Event Card 3: Fashion -->
+            <div class="event-card">
+                <div class="card-image">
+                    <img src="https://i.ibb.co/9kC5H2Gp/1785947435544.png" alt="Lagos Fashion Week 2026">
+                    <button class="heart-btn">
+                        <i class="ph ph-heart icon-sm"></i>
+                    </button>
+                </div>
+                <div class="card-content">
+                    <h3>Lagos Fashion Week 2026</h3>
+                    <div class="event-details">
+                        <p>
+                            <i class="ph ph-calendar-blank icon-sm"></i>
+                            Sat, 15, Jun 2026 - 7:00pm
+                        </p>
+                        <p>
+                            <i class="ph ph-map-pin icon-sm"></i>
+                            Eko Convention Center, Lagos
+                        </p>
+                    </div>
+                    <p class="price">From <span>₦7,500</span></p>
+                </div>
+            </div>
+
+            <!-- Event Card 4: Comedy -->
+            <div class="event-card">
+                <div class="card-image">
+                    <img src="https://i.ibb.co/Ps1pC5Zs/1785947537612.png" alt="The Comedy Hangout">
+                    <button class="heart-btn">
+                        <i class="ph ph-heart icon-sm"></i>
+                    </button>
+                </div>
+                <div class="card-content">
+                    <h3>The Comedy Hangout</h3>
+                    <div class="event-details">
+                        <p>
+                            <i class="ph ph-calendar-blank icon-sm"></i>
+                            Sat, 15, Jun 2026 - 7:00pm
+                        </p>
+                        <p>
+                            <i class="ph ph-map-pin icon-sm"></i>
+                            Eko Convention Center, Lagos
+                        </p>
+                    </div>
+                    <p class="price">From <span>₦2,000</span></p>
+                </div>
+            </div>
+
+            <!-- Event Card 5: Entertainment -->
+            <div class="event-card">
+                <div class="card-image">
+                    <img src="https://i.ibb.co/HLt2FQn5/1785947650108.png" alt="The Comedy Hangout">
+                    <button class="heart-btn">
+                        <i class="ph ph-heart icon-sm"></i>
+                    </button>
+                </div>
+                <div class="card-content">
+                    <h3>The Comedy Hangout</h3>
+                    <div class="event-details">
+                        <p>
+                            <i class="ph ph-calendar-blank icon-sm"></i>
+                            Sat, 15, Jun 2026 - 7:00pm
+                        </p>
+                        <p>
+                            <i class="ph ph-map-pin icon-sm"></i>
+                            Eko Convention Center, Lagos
+                        </p>
+                    </div>
+                    <p class="price">From <span>₦2,000</span></p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Popular Categories -->
+    <section class="section">
+        <div class="section-header">
+            <h2 class="section-title">Popular Categories</h2>
+            <a href="#" class="view-all">View all categories</a>
+        </div>
+        
+        <div class="categories-grid" id="categoriesGrid">
+            <!-- Category: Music -->
+            <div class="category-card" data-category="Music">
+                <i class="ph ph-music-notes icon-lg"></i>
+                Music
+            </div>
+            <!-- Category: Business -->
+            <div class="category-card" data-category="Business">
+                <i class="ph ph-briefcase icon-lg"></i>
+                Business
+            </div>
+            <!-- Category: Tech -->
+            <div class="category-card" data-category="Tech">
+                <i class="ph ph-desktop icon-lg"></i>
+                Tech
+            </div>
+            <!-- Category: Sports -->
+            <div class="category-card" data-category="Sports">
+                <i class="ph ph-sneaker icon-lg"></i>
+                Sports
+            </div>
+            <!-- Category: Fashion -->
+            <div class="category-card" data-category="Fashion">
+                <i class="ph ph-t-shirt icon-lg"></i>
+                Fashion
+            </div>
+            <!-- Category: Food & Drinks -->
+            <div class="category-card" data-category="Food & Drinks">
+                <i class="ph ph-fork-knife icon-lg"></i>
+                Food & Drinks
+            </div>
+            <!-- Category: Education -->
+            <div class="category-card" data-category="Education">
+                <i class="ph ph-graduation-cap icon-lg"></i>
+                Education
+            </div>
+            <!-- Category: More -->
+            <div class="category-card" data-category="More">
+                <i class="ph ph-squares-four icon-lg"></i>
+                More
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Layout: Upcoming & Newsletter -->
+    <section class="section bottom-layout">
+        
+        <!-- Upcoming Events List -->
+        <div class="upcoming-events">
+            <h2 class="section-title">Upcoming Events</h2>
+            
+            <div id="upcomingEventsList">
+                <!-- Upcoming Event 1 -->
+                <div class="list-card">
+                    <div class="list-img">
+                        <img src="https://i.ibb.co/0pSnvJZT/Frame-542.png" alt="Startup Pitch Night">
+                    </div>
+                    <div class="list-info">
+                        <h4>Startup Pitch Night</h4>
+                        <p>Wed, 12 Jun 2026 - 6:00 PM<br>Civic Center, Lagos</p>
+                    </div>
+                    <div class="list-action">
+                        <p>From <span>₦5,000</span></p>
+                        <button class="bookmark-btn">
+                            <!-- Phosphor: Bookmark -->
+                            <i class="ph ph-bookmark-simple icon"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Upcoming Event 2 -->
+                <div class="list-card">
+                    <div class="list-img">
+                        <img src="https://i.ibb.co/ZzqhxPr1/Frame-542-1.png" alt="The Creative Minds Summit">
+                    </div>
+                    <div class="list-info">
+                        <h4>The Creative Minds Summit</h4>
+                        <p>Fri, 12 July 2026 - 10:00 AM<br>Eko Hotel, Lagos</p>
+                    </div>
+                    <div class="list-action">
+                        <p>From <span>₦7,000</span></p>
+                        <button class="bookmark-btn">
+                            <!-- Phosphor: Bookmark -->
+                            <i class="ph ph-bookmark-simple icon"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#" class="view-all list-view-all">
+                View all upcoming events 
+                <!-- Phosphor: Arrow Right -->
+                <i class="ph ph-arrow-right icon-sm"></i>
+            </a>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="newsletter-box">
+            <h2>Stay in the Loop</h2>
+            <p>Get updates about new events<br>and exclusive offers,</p>
+            <form class="subscribe-form" id="newsletterForm">
+                <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                <button type="submit" class="primary-btn">Subscribe</button>
+            </form>
+        </div>
+
+    </section>
+
+    <!-- API Driver & Event Binding Script -->
+    <script src="api.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const featuredGrid = document.getElementById('featuredEventsGrid');
+            const upcomingList = document.getElementById('upcomingEventsList');
+            const heroSearchForm = document.getElementById('heroSearchForm');
+            const searchInput = document.getElementById('searchInput');
+            const locationInput = document.getElementById('locationInput');
+            const categoryCards = document.querySelectorAll('.category-card');
+
+            // Fetch and render events from GET /api/v1/events
+            async function fetchAndRenderEvents(queryParams = '') {
+                try {
+                    const endpoint = queryParams ? `/api/v1/events?${queryParams}` : '/api/v1/events';
+                    const events = await apiRequest(endpoint, 'GET');
+
+                    if (events && Array.isArray(events) && events.length > 0) {
+                        featuredGrid.innerHTML = events.map(event => `
+                            <div class="event-card" data-id="${event.id || ''}">
+                                <div class="card-image">
+                                    <img src="${event.image || 'https://i.ibb.co/WNhWPCTz/1785947037545.png'}" alt="${event.title || 'Event'}">
+                                    <button class="heart-btn">
+                                        <i class="ph ph-heart icon-sm"></i>
+                                    </button>
+                                </div>
+                                <div class="card-content">
+                                    <h3>${event.title || 'Untitled Event'}</h3>
+                                    <div class="event-details">
+                                        <p>
+                                            <i class="ph ph-calendar-blank icon-sm"></i> 
+                                            ${event.date || 'TBD'}
+                                        </p>
+                                        <p>
+                                            <i class="ph ph-map-pin icon-sm"></i> 
+                                            ${event.location || 'Lagos'}
+                                        </p>
+                                    </div>
+                                    <p class="price">From <span>₦${event.price || '0'}</span></p>
+                                </div>
+                            </div>
+                        `).join('');
+
+                        upcomingList.innerHTML = events.slice(0, 2).map(event => `
+                            <div class="list-card" data-id="${event.id || ''}">
+                                <div class="list-img">
+                                    <img src="${event.image || 'https://i.ibb.co/0pSnvJZT/Frame-542.png'}" alt="${event.title || 'Event'}">
+                                </div>
+                                <div class="list-info">
+                                    <h4>${event.title || 'Upcoming Event'}</h4>
+                                    <p>${event.date || 'TBD'}<br>${event.location || 'Lagos'}</p>
+                                </div>
+                                <div class="list-action">
+                                    <p>From <span>₦${event.price || '0'}</span></p>
+                                    <button class="bookmark-btn">
+                                        <i class="ph ph-bookmark-simple icon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        `).join('');
+                    }
+                } catch (err) {
+                    console.error('Failed to fetch events from API:', err);
+                }
+            }
+
+            // Load events on initial page mount
+            await fetchAndRenderEvents();
+
+            // Handle Hero Search form submission
+            if (heroSearchForm) {
+                heroSearchForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    const searchTerm = searchInput.value.trim();
+                    const locationTerm = locationInput.value.trim();
+
+                    const params = new URLSearchParams();
+                    if (searchTerm) params.append('search', searchTerm);
+                    if (locationTerm) params.append('location', locationTerm);
+
+                    await fetchAndRenderEvents(params.toString());
+                });
+            }
+
+            // Handle Category card click filtering
+            categoryCards.forEach(card => {
+                card.addEventListener('click', async () => {
+                    const category = card.getAttribute('data-category');
+                    if (category && category !== 'More') {
+                        await fetchAndRenderEvents(`category=${encodeURIComponent(category)}`);
+                    }
+                });
+            });
+
+            // Newsletter subscription handler
+            const newsletterForm = document.getElementById('newsletterForm');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const email = document.getElementById('newsletterEmail').value.trim();
+                    if (email) {
+                        alert('Successfully subscribed to newsletter!');
+                        document.getElementById('newsletterEmail').value = '';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

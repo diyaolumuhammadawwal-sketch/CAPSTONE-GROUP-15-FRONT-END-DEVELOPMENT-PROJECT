@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Header</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons (Web version) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Your Stylesheet -->
+    <link rel="stylesheet" href="Project.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        
+        <!-- Left: Logo -->
+        <div class="logo-container">
+            <img src="https://i.ibb.co/MDntWjX7/f153002366fc9f888e0fd9008ffa810ae4d40fad.png" alt="Company Logo" class="logo">
+            <span class="brand-text">NexTicket</span>
+        </div>
+
+        <!-- Middle: Search Box -->
+        <div class="search-container">
+            <i class="ph ph-magnifying-glass search-icon"></i>
+            <input type="text" placeholder="search events, attendee, orders..." class="search-input">
+        </div>
+
+        <!-- Right: Actions Group -->
+        <div class="action-group">
+            
+            <div class="icons-group">
+                <div class="icon-wrapper">
+                    <i class="ph ph-bell"></i>
+                    <span class="notification-badge">6</span>
+                </div>
+                <i class="ph ph-envelope-simple"></i>
+                <i class="ph ph-question"></i>
+            </div>
+
+            <div class="organizer-profile">
+                <div class="avatar">ON</div>
+                <div class="organizer-info">
+                    <span class="organizer-name">Organizer Name</span>
+                    <i class="ph ph-caret-down"></i>
+                </div>
+            </div>
+            
+        </div>
+        
+    </header>
+
+    <!-- DASHBOARD WRAPPER -->
+    <div class="dashboard-body">
+
+        <!-- SIDEBAR MENU -->
+        <aside class="sidebar-container">
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <img src="https://i.ibb.co/hFZ08vNN/Vector-3.png" alt="Dashboard Icon">
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-calendar-blank"></i>
+                    <span>Event</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-ticket"></i>
+                    <span>Tickets</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-receipt"></i>
+                    <span>Orders</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-users"></i>
+                    <span>Attendees</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-chart-line-up"></i>
+                    <span>Analytics</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-megaphone"></i>
+                    <span>Marketing</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-file-text"></i>
+                    <span>Reports</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+            <div class="quick-actions-box">
+                <div class="quick-actions-header">
+                    <div class="qa-title-wrap">
+                        <img src="https://i.ibb.co/nNnTQvq2/ix-electrical-energy-filled.png" alt="Quick Actions Icon">
+                        <span>Quick Actions</span>
+                    </div>
+                </div>
+                <button class="action-btn">
+                       <img src="https://i.ibb.co/tPmyGWJc/griddy-icons-plus.png">
+                    <span>Create Event</span>
+                </button>
+                <button class="action-btn">
+                    <img src="https://i.ibb.co/qLFr5KZ0/ic-round-qr-code.png">
+                    <span>Scan QR Code</span>
+                </button>
+                <button class="action-btn">
+                    <img src="https://i.ibb.co/jvXSCmVK/guidance-send.png">
+                    <span>Send Campaigns</span>
+                </button>
+                <button class="action-btn">
+                    <img src="https://i.ibb.co/Kz97nP3n/uim-process.png">
+                    <span>Process Refund</span>
+                </button>
+            </div>
+        </aside>
+          
+        <!-- MAIN CONTENT AREA -->
+        <main class="main-content">
+
+          <!-- Section Header -->
+          <div class="section-header">
+            <div class="header-titles">
+              <h1 class="page-title">Dashboard</h1>
+              <p class="page-subtitle">Welcome back, Organizer!</p>
+            </div>
+            <button class="primary-btn">+ New Event</button>
+          </div>
+
+          <!-- Metrics Cards -->
+          <div class="metrics-container">
+            <div class="metric-card">
+              <div class="icon-bg bg-yellow">
+                <img src="https://i.ibb.co/Vcb28MXb/1.png" alt="Revenue Icon" class="icon-revenue">
+              </div>
+              <div class="card-text">
+                <span class="title">Total Sales</span>
+                <h3 class="value">₦1,250,000</h3>
+                <span class="sub-text">12% vs last 7 days</span>
+              </div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="icon-bg bg-green">
+                <img src="https://i.ibb.co/Y7w6hTqb/2.png" alt="Tickets Icon" class="icon-tickets">
+              </div>
+              <div class="card-text">
+                <span class="title">Ticket Sold</span>
+                <h3 class="value">1,243</h3>
+                <span class="sub-text">8% vs last 7 days</span>
+              </div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="icon-bg bg-blue">
+                <img src="https://i.ibb.co/mCd7gHky/3.png" alt="Events Icon" class="icon-events">
+              </div>
+              <div class="card-text">
+                <span class="title">Upcoming Events</span>
+                <h3 class="value">8</h3>
+                <span class="sub-text">-No change</span>
+              </div>
+            </div>
+            
+            <div class="metric-card">
+              <div class="icon-bg bg-purple">
+                <img src="https://i.ibb.co/7tp7T8jF/4.png" alt="Payout Icon" class="icon-payout">
+              </div>
+              <div class="card-text">
+                <span class="title">Total Revenue</span>
+                <h3 class="value">₦950,000</h3>
+                <span class="sub-text">15% vs last 7 days</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chart Panel -->
+          <div class="panel-card mt-32">
+              <div class="panel-header">
+                  <h2 class="panel-title">Revenue Overview</h2>
+                  <div class="dropdown-filter">
+                      <span>This Week</span>
+                      <i class="ph ph-caret-down"></i>
+                  </div>
+              </div>
+              
+              <div class="chart-layout">
+                  <div class="y-axis">
+                      <span>200k</span>
+                      <span>150k</span>
+                      <span>100k</span>
+                      <span>50k</span>
+                      <span>0</span>
+                  </div>
+                  
+                  <div class="chart-area">
+                      <img src="https://i.ibb.co/9HnzFNhh/Vector.png" alt="Revenue Trend Line" class="revenue-vector">
+                  </div>
+                  
+                  <div class="grid-spacer"></div>
+                  
+                  <div class="x-axis">
+                      <span>Mon</span>
+                      <span>Tue</span>
+                      <span>Wed</span>
+                      <span>Thu</span>
+                      <span>Fri</span>
+                      <span>Sat</span>
+                      <span>Sun</span>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Bottom Split Grid -->
+          <div class="bottom-split-grid mt-24">
+              
+              <!-- Upcoming Events -->
+              <div class="panel-card">
+                  <div class="panel-header">
+                      <h2 class="panel-title">Upcoming Events</h2>
+                      <a href="#" class="view-all-link">View all</a>
+                  </div>
+                  
+                  <div class="events-list">
+                      <div class="event-item">
+                          <img src="https://i.ibb.co/qFV194P4/Rectangle-215.png" alt="Event Thumbnail" class="event-thumb">
+                          <div class="event-details">
+                              <h4 class="event-name">Afro Beats Live Concert</h4>
+                              <p class="event-meta">24 Aug 2026 &nbsp;&bull;&nbsp; Eko Convention Centre</p>
+                              <p class="event-tickets">Tickets Left: 120/500</p>
+                          </div>
+                      </div>
+                      
+                      <div class="event-item">
+                          <img src="https://i.ibb.co/Lzb27Dgc/Rectangle-214.png" alt="Event Thumbnail" class="event-thumb">
+                          <div class="event-details">
+                              <h4 class="event-name">Tech Innovators Summit</h4>
+                              <p class="event-meta">05 Sep 2026 &nbsp;&bull;&nbsp; Landmark Centre</p>
+                              <p class="event-tickets">Tickets Left: 230/800</p>
+                          </div>
+                      </div>
+                      
+                      <div class="event-item">
+                          <img src="https://i.ibb.co/HpPKfS1F/Rectangle-214-1.png" alt="Event Thumbnail" class="event-thumb">
+                          <div class="event-details">
+                              <h4 class="event-name">Food & Drinks Festival</h4>
+                              <p class="event-meta">12 Sep 2026 &nbsp;&bull;&nbsp; Muri Okunola Park</p>
+                              <p class="event-tickets">Tickets Left: 150/400</p>
+                          </div>
+                      </div>
+                  </div>
+                  
+                  <div class="panel-footer">
+                      <a href="#" class="footer-link">View all events</a>
+                  </div>
+              </div>
+
+              <!-- Recent Ticket Sales -->
+              <div class="panel-card">
+                  <div class="panel-header">
+                      <h2 class="panel-title">Recent Ticket Sales</h2>
+                      <a href="#" class="view-all-link">View all</a>
+                  </div>
+                  
+                  <div class="table-container">
+                      <table class="sales-table">
+                          <thead>
+                              <tr>
+                                  <th>Buyer</th>
+                                  <th>Event</th>
+                                  <th>Ticket Type</th>
+                                  <th>Amount</th>
+                                  <th>Status</th>
+                              </tr>
+                          </thead>
+                          <tbody>
+                              <tr>
+                                  <td>
+                                      <div class="table-buyer">
+                                          <div class="avatar-small bg-yellow">JD</div>
+                                          <span>John Doe</span>
+                                      </div>
+                                  </td>
+                                  <td>Afro Beats Live</td>
+                                  <td><span class="ticket-badge">VIP</span></td>
+                                  <td>₦20,000</td>
+                                  <td><span class="status-badge paid">Paid</span></td>
+                              </tr>
+                              <tr>
+                                  <td>
+                                      <div class="table-buyer">
+                                          <div class="avatar-small bg-grey">JS</div>
+                                          <span>Jane Smith</span>
+                                      </div>
+                                  </td>
+                                  <td>Tech Innovators Summit</td>
+                                  <td><span class="ticket-badge">Standard</span></td>
+                                  <td>₦20,000</td>
+                                  <td><span class="status-badge paid">Paid</span></td>
+                              </tr>
+                              <tr>
+                                  <td>
+                                      <div class="table-buyer">
+                                          <div class="avatar-small bg-pink">MJ</div>
+                                          <span>Michael Johnson</span>
+                                      </div>
+                                  </td>
+                                  <td>Afro Beats Live</td>
+                                  <td><span class="ticket-badge">VIP</span></td>
+                                  <td>₦20,000</td>
+                                  <td><span class="status-badge paid">Paid</span></td>
+                              </tr>
+                              <tr>
+                                  <td>
+                                      <div class="table-buyer">
+                                          <div class="avatar-small bg-purple">ED</div>
+                                          <span>Emily Davis</span>
+                                      </div>
+                                  </td>
+                                  <td>Food & Drinks Festival</td>
+                                  <td><span class="ticket-badge">Standard</span></td>
+                                  <td>₦20,000</td>
+                                  <td><span class="status-badge paid">Paid</span></td>
+                              </tr>
+                              <tr>
+                                  <td>
+                                      <div class="table-buyer">
+                                          <div class="avatar-small bg-green">DW</div>
+                                          <span>David Wilson</span>
+                                      </div>
+                                  </td>
+                                  <td>Tech Innovators Summit</td>
+                                  <td><span class="ticket-badge">VIP</span></td>
+                                  <td>₦20,000</td>
+                                  <td><span class="status-badge paid">Paid</span></td>
+                              </tr>
+                              <tr>
+                                  <td>
+                                      <div class="table-buyer">
+                                          <div class="avatar-small bg-light-green">SB</div>
+                                          <span>Sarah Brown</span>
+                                      </div>
+                                  </td>
+                                  <td>Afro Beats Live</td>
+                                  <td><span class="ticket-badge">VIP</span></td>
+                                  <td>₦20,000</td>
+                                  <td><span class="status-badge paid">Paid</span></td>
+                              </tr>
+                          </tbody>
+                      </table>
+                  </div>
+                  
+                  <div class="panel-footer">
+                      <a href="#" class="footer-link">View all sales</a>
+                  </div>
+              </div>
+              
+          </div>
+
+        </main>
+    </div> 
+    <script src="api.js"></script>
+
+    <!-- 2. Your inline JS driver for the Dashboard -->
+    <script>
+      // Wait for the HTML to fully load before running the script
+      document.addEventListener('DOMContentLoaded', async () => {
+        
+        // Target the container that holds the event list
+        const eventsContainer = document.querySelector('.events-list');
+        
+        // Fetch the organizer's events using the endpoint from your API docs
+        // Note: The endpoint is /events/my-events
+        const eventData = await apiRequest('/events/my-events', 'GET');
+        
+        if (eventsContainer) {
+            // Clear out the hardcoded HTML dummy events
+            eventsContainer.innerHTML = ''; 
+            
+            // Check if we got an array of events back from the backend
+            if (eventData && eventData.length > 0) {
+                
+                // Loop through each event from the database
+                eventData.forEach(event => {
+                    
+                    // Format the date to look nice (e.g., "24 Aug 2026")
+                    const eventDate = new Date(event.startDate).toLocaleDateString('en-GB', {
+                        day: '2-digit', month: 'short', year: 'numeric'
+                    });
+
+                    // Build the exact HTML structure you already designed
+                    const eventHTML = `
+                        <div class="event-item">
+                            <!-- Using a placeholder image until your backend supports image uploads -->
+                            <img src="https://i.ibb.co/qFV194P4/Rectangle-215.png" alt="Event Thumbnail" class="event-thumb">
+                            
+                            <div class="event-details">
+                                <h4 class="event-name">${event.title}</h4>
+                                <p class="event-meta">${eventDate} &nbsp;&bull;&nbsp; ${event.venue}</p>
+                                <p class="event-tickets">Capacity: ${event.capacity}</p>
+                            </div>
+                        </div>
+                    `;
+                    
+                    // Inject the new event into the page
+                    eventsContainer.innerHTML += eventHTML;
+                });
+            } else {
+                // What to show if the organizer hasn't created any events yet
+                eventsContainer.innerHTML = '<p style="color: #888; padding: 20px;">No upcoming events found. Click + New Event to start!</p>';
+            }
+        }
+      });
+    </script>
+</body>
+</html>
