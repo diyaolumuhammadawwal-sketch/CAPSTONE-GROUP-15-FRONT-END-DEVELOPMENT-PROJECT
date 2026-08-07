@@ -1,0 +1,1177 @@
+/*--- General Reset ---*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/*--- Body Styling ---*/
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8f8f8;
+    color:#222;
+}
+
+
+/*--- Main Container ---*/
+
+.container{
+    width:100%;
+}
+
+
+/*--- Navigation Bar ---*/
+
+.navbar{
+    width:100%;
+    height:80px;
+
+    background:#ffffff;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 40px;
+
+    border-bottom:1px solid #e5e5e5;
+}
+
+
+/*--- Logo Area ---*/
+
+.logo-area{
+    display:flex;
+    align-items:center;
+}
+
+.logo{
+    width:170px;
+    height:auto;
+}
+
+
+/*--- Navigation Menu ---*/
+
+.nav-menu{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:#222;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-menu a:hover{
+    color:#F4B400;
+}
+
+
+/*--- Active Menu ---*/
+
+.nav-menu .active{
+    background:#F4B400;
+    color:#000;
+
+    padding:10px 16px;
+
+    border-radius:6px;
+}
+
+
+/*--- Right Navigation ---*/
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+
+/*--- Search Box ---*/
+
+.search-box{
+
+    width:220px;
+    height:42px;
+
+    background:#fff;
+
+    border:1px solid #d9d9d9;
+    border-radius:8px;
+
+    display:flex;
+    align-items:center;
+
+    padding:0 15px;
+
+    gap:10px;
+}
+
+.search-box input{
+
+    border:none;
+    outline:none;
+
+    width:100%;
+
+    font-size:14px;
+
+    background:transparent;
+}
+
+.search-box i{
+    color:#666;
+}
+
+
+/*--- Notification Button ---*/
+
+.notification-btn{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+    background:#ffffff;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    position:relative;
+
+    font-size:18px;
+}
+
+
+/*--- Notification Badge ---*/
+
+.notification-badge{
+
+    position:absolute;
+
+    top:3px;
+    right:2px;
+
+    width:18px;
+    height:18px;
+
+    background:#F4B400;
+    color:#000;
+
+    border-radius:50%;
+
+    font-size:10px;
+    font-weight:bold;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+/*--- User Profile ---*/
+
+.profile{
+
+    display:flex;
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+}
+
+.profile img{
+
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+}
+
+.profile span{
+
+    font-size:14px;
+    font-weight:600;
+}
+
+.profile i{
+
+    font-size:12px;
+
+    color:#666;
+}
+
+
+/*--- Responsive Design ---*/
+
+@media(max-width:992px){
+
+    .nav-menu{
+        display:none;
+    }
+
+    .search-box{
+        width:170px;
+    }
+
+    .navbar{
+        padding:0 20px;
+    }
+}
+
+@media(max-width:768px){
+
+    .search-box{
+        display:none;
+    }
+
+    .profile span{
+        display:none;
+    }
+
+    .navbar{
+        height:70px;
+    }
+
+    .logo{
+        width:145px;
+    }
+}
+
+/*--- Main Browse Events Layout ---*/
+
+.browse-events{
+
+    display:grid;
+
+    grid-template-columns:300px 1fr;
+
+    gap:35px;
+
+    padding:35px 40px;
+
+    align-items:start;
+
+}
+
+
+
+/*--- Filter Sidebar Placeholder ---*/
+
+.filter-sidebar{
+
+    background:#ffffff;
+
+    border:1px solid #e5e5e5;
+
+    border-radius:10px;
+
+    min-height:900px;
+
+}
+
+
+
+/*--- Events Content ---*/
+
+.events-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+}
+
+
+
+/*--- Events Header ---*/
+
+.events-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+}
+
+
+
+.events-header h2{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#222;
+
+}
+
+
+
+.events-header p{
+
+    margin-top:8px;
+
+    color:#777;
+
+    font-size:16px;
+
+}
+
+
+
+/*--- Events Count ---*/
+
+.events-count{
+
+    font-size:17px;
+
+    font-weight:500;
+
+    color:#444;
+
+}
+
+
+
+.events-count span{
+
+    color:#F4B400;
+
+    font-weight:700;
+
+}
+
+
+
+/*--- Event Grid Placeholder ---*/
+
+.events-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+/*--- Responsive Layout ---*/
+
+@media(max-width:1100px){
+
+    .browse-events{
+
+        grid-template-columns:260px 1fr;
+
+    }
+
+}
+
+
+
+@media(max-width:900px){
+
+    .browse-events{
+
+        grid-template-columns:1fr;
+
+    }
+
+   
+}
+
+
+
+@media(max-width:768px){
+
+    .events-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:10px;
+
+    }
+
+    .browse-events{
+
+        padding:20px;
+
+    }
+
+}
+
+/*--- Filter Sidebar ---*/
+
+.filter-sidebar{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    border:1px solid #e5e5e5;
+
+}
+
+
+/*--- Filter Title ---*/
+
+.filter-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.filter-title h3{
+
+    font-size:22px;
+
+}
+
+.filter-title a{
+
+    text-decoration:none;
+
+    color:#F4B400;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+
+/*--- Filter Groups ---*/
+
+.filter-group{
+
+    margin-bottom:28px;
+
+}
+
+.filter-group label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+
+/*--- Inputs and Selects ---*/
+
+.filter-group input[type="text"],
+.filter-group input[type="date"],
+.filter-group select{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #d8d8d8;
+
+    border-radius:8px;
+
+    outline:none;
+
+    font-size:14px;
+
+}
+
+
+/*--- Category Buttons ---*/
+
+.category-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+}
+
+.category-buttons button{
+
+    padding:10px 16px;
+
+    border:1px solid #ddd;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.category-buttons button:hover{
+
+    background:#F4B400;
+
+    color:#fff;
+
+}
+
+.category-buttons .active{
+
+    background:#F4B400;
+
+    color:#fff;
+
+}
+
+
+/*--- Range Slider ---*/
+
+.filter-group input[type="range"]{
+
+    width:100%;
+
+}
+
+.price-value{
+
+    display:block;
+
+    margin-top:10px;
+
+    font-weight:600;
+
+    color:#F4B400;
+
+}
+
+
+/*--- Checkboxes ---*/
+
+.check-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.check-group label{
+
+    font-weight:400;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+
+/*--- Filter Buttons ---*/
+
+.filter-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.apply-btn{
+
+    padding:14px;
+
+    background:#F4B400;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+.apply-btn:hover{
+
+    background:#d89d00;
+
+}
+
+.reset-btn{
+
+    padding:14px;
+
+    border:1px solid #ccc;
+
+    background:#fff;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+.reset-btn:hover{
+
+    background:#f5f5f5;
+
+}
+
+/*--- Event Cards Grid ---*/
+
+.events-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+}
+
+
+/*--- Event Card ---*/
+
+.event-card{
+
+    background:#ffffff;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.event-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+/*--- Image Placeholder ---*/
+
+.event-image1{
+
+    height:220px;
+
+    background:url(Asake_live.jpg);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#666;
+
+    font-weight:bold;
+
+    position:relative;
+
+}
+
+.event-image2{
+
+    height:220px;
+
+    background:url(Burna_Boy.jpg) no-repeat;
+    background-size: cover;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#666;
+
+    font-weight:bold;
+
+    position:relative;
+
+}
+
+.event-image3{
+
+    height:220px;
+
+    background:url(Football_Finals.jpg) no-repeat;
+    background-size: cover;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#666;
+
+    font-weight:bold;
+
+    position:relative;
+
+}
+
+.event-image4{
+
+    height:220px;
+
+    background:url(Workshop.jpg) no-repeat;
+    background-size: cover;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#666;
+
+    font-weight:bold;
+
+    position:relative;
+
+}
+
+.event-image5{
+
+    height:220px;
+
+    background:url(Conference.jpg) no-repeat;
+    background-size: cover;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#666;
+
+    font-weight:bold;
+
+    position:relative;
+
+}
+
+.event-image6{
+
+    height:220px;
+
+    background:url(Food_Culture.jpg) no-repeat;
+    background-size: cover;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#666;
+
+    font-weight:bold;
+
+    position:relative;
+
+}
+/*--- Category Badge ---*/
+
+.event-category{
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    background:#F4B400;
+
+    color:#fff;
+
+    padding:8px 14px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+}
+
+
+/*--- Favourite Button ---*/
+
+.favorite-btn{
+
+    position:absolute;
+
+    top:15px;
+
+    right:15px;
+
+    width:40px;
+
+    height:40px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    cursor:pointer;
+
+}
+
+
+/*--- Event Details ---*/
+
+.event-details{
+
+    padding:22px;
+
+}
+
+.event-details h3{
+
+    margin-bottom:18px;
+
+    font-size:20px;
+
+    line-height:1.4;
+
+}
+
+.event-date,
+
+.event-location{
+
+    color:#666;
+
+    margin-bottom:12px;
+
+    display:flex;
+
+    gap:10px;
+
+    align-items:center;
+
+}
+
+
+/*--- Footer ---*/
+
+.event-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:20px;
+
+}
+
+
+/*--- Price ---*/
+
+.price{
+
+    color:#F4B400;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+
+/*--- Book Button ---*/
+
+.book-btn{
+
+    padding:12px 22px;
+
+    border:none;
+
+    background:#F4B400;
+
+    color:#fff;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.book-btn:hover{
+
+    background:#d89d00;
+
+}
+
+/*--- Pagination ---*/
+
+.pagination{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-top:50px;
+
+    margin-bottom:20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+/*--- Pagination Buttons ---*/
+
+.page-btn,
+
+.page-number{
+
+    width:45px;
+
+    height:45px;
+
+    border:1px solid #d9d9d9;
+
+    background:#ffffff;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+/*--- Hover Effect ---*/
+
+.page-btn:hover,
+
+.page-number:hover{
+
+    background:#F4B400;
+
+    color:#ffffff;
+
+    border-color:#F4B400;
+
+}
+
+
+/*--- Active Page ---*/
+
+.page-number.active{
+
+    background:#F4B400;
+
+    color:#ffffff;
+
+    border-color:#F4B400;
+
+}
+
+
+/*--- Three Dots ---*/
+
+.page-dots{
+
+    font-size:20px;
+
+    color:#666666;
+
+    padding:0 8px;
+
+}
+
+
+/*--- Mobile Responsive ---*/
+
+@media(max-width:768px){
+
+    .pagination{
+
+        gap:8px;
+
+    }
+
+    .page-btn,
+
+    .page-number{
+
+        width:40px;
+
+        height:40px;
+
+    }
+
+}
+
+/*--- Bottom Navigation ---*/
+
+.bottom-navigation{
+
+    display:none;
+
+    position:fixed;
+
+    bottom:0;
+
+    left:0;
+
+    width:100%;
+
+    height:72px;
+
+    background:#ffffff;
+
+    border-top:1px solid #E5E7EB;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    z-index:1000;
+
+    box-shadow:0 -4px 12px rgba(0,0,0,.08);
+
+}
+
+
+/*--- Navigation Item ---*/
+
+.bottom-nav-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:6px;
+
+    flex:1;
+
+    text-decoration:none;
+
+    color:#6B7280;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+
+/*--- Navigation Icon ---*/
+
+.bottom-nav-item i{
+
+    font-size:20px;
+
+}
+
+
+/*--- Active Navigation Item ---*/
+
+.bottom-nav-item.active{
+
+    color:#F4B400;
+
+}
+
+
+/*--- Hover Effect ---*/
+
+.bottom-nav-item:hover{
+
+    color:#F4B400;
+
+}
+
+
+/*--- Mobile Responsive ---*/
+
+@media(max-width:768px){
+
+    .bottom-navigation{
+
+        display:flex;
+
+    }
+
+    body{
+
+        padding-bottom:80px;
+
+    }
+
+}

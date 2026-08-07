@@ -1,0 +1,850 @@
+/*--- Google Font ---*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+
+/*--- Reset Starts Here ---*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:#FFFFFF;
+
+}
+
+/*--- Reset Ends Here ---*/
+
+
+
+/*--- Main Container Starts Here ---*/
+
+.forgot-container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:grid;
+
+    grid-template-columns:1.2fr 1fr;
+
+    position:relative;
+
+}
+
+.Password_h2{
+    font-weight: 600;
+    font-size: 35px;
+}
+
+/*--- Main Container Ends Here ---*/
+
+
+
+/*--- Left Image Section Starts Here ---*/
+
+.image-section{
+
+    position:relative;
+    overflow:hidden;
+    background: url(Forgot_Password.jpg) no-repeat;
+    background-size: cover;
+
+
+}
+
+.image-section img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+    
+
+}
+
+/*--- Left Image Section Ends Here ---*/
+
+
+
+/*--- Right Form Section Starts Here ---*/
+
+.form-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:60px;
+
+}
+
+.form-wrapper{
+
+    width:100%;
+
+    max-width:420px;
+
+}
+
+.logo{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    color:#222;
+
+    margin-bottom:15px;
+
+}
+
+.logo span{
+
+    color:#F4B400;
+
+}
+
+.form-wrapper h1{
+
+    font-size:48px;
+
+    color:#222;
+
+    margin-bottom:15px;
+
+}
+
+.description{
+
+    color:#666;
+
+    line-height:1.6;
+
+    margin-bottom:35px;
+
+}
+
+/*--- Right Form Section Ends Here ---*/
+
+
+
+/*--- Input Box Starts Here ---*/
+
+.input-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    border:1px solid #D8D8D8;
+
+    border-radius:8px;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+}
+
+.input-box i{
+
+    color:#9CA3AF;
+
+}
+
+.input-box input{
+
+    border:none;
+
+    outline:none;
+
+    width:100%;
+
+    font-size:16px;
+
+}
+
+/*--- Input Box Ends Here ---*/
+
+
+
+/*--- Button Starts Here ---*/
+
+.reset-btn{
+
+    width:100%;
+
+    border:none;
+
+    background:#E4A900;
+
+    color:#FFFFFF;
+
+    padding:16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.reset-btn:hover{
+
+    background:#C89200;
+
+}
+
+/*--- Button Ends Here ---*/
+
+
+
+/*--- Back Link Starts Here ---*/
+
+.back-link{
+
+    display:block;
+
+    margin-top:25px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    color:#444;
+
+    font-weight:500;
+
+}
+
+.back-link:hover{
+
+    color:#E4A900;
+
+}
+
+/*--- Back Link Ends Here ---*/
+
+
+
+/*--- Slider Buttons Starts Here ---*/
+
+.slider-btn{
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#666;
+
+    color:#FFFFFF;
+
+    cursor:pointer;
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    z-index:10;
+
+}
+
+.left-btn{
+
+    left:20px;
+
+}
+
+.right-btn{
+
+    right:20px;
+
+}
+
+/*--- Slider Buttons Ends Here ---*/
+
+
+
+/*--- Responsive Starts Here ---*/
+
+@media(max-width:900px){
+
+    .forgot-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .image-section{
+
+        height:350px;
+
+    }
+
+    .form-section{
+
+        padding:40px 25px;
+
+    }
+
+    .slider-btn{
+
+        display:none;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .logo{
+
+        font-size:30px;
+
+    }
+
+    .form-wrapper h1{
+
+        font-size:36px;
+
+    }
+
+}
+
+/*--- Responsive Ends Here ---*/
+
+
+/* Create Account Styling*/
+
+#Create_Account{
+
+    position:relative;
+
+    overflow:hidden;
+   background-image: url(Create_Account.jpg);
+    background-size: cover;
+}
+
+.forgot-container,
+.signup-container{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+
+    background:#ffffff;
+
+    overflow:hidden;
+
+}
+
+
+/*--- Left Image Section ---*/
+
+.image-section1{
+
+    flex:1;
+
+    position:relative;
+    background: url(Create_Account1.jpg) no-repeat;
+    overflow:hidden;
+
+}
+
+
+.image-section img1{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+
+/*--- Right Form Section ---*/
+
+.form-section{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#ffffff;
+
+    padding:60px 40px;
+
+}
+
+
+/*--- Form Wrapper ---*/
+
+.form-wrapper{
+
+    width:100%;
+    max-width:360px;
+
+}
+
+
+/*--- Logo ---*/
+
+.logo{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:#222;
+
+    margin-bottom:14px;
+
+}
+
+
+.logo span{
+
+    color:#F4B400;
+
+}
+
+
+/*--- Heading ---*/
+
+.form-wrapper h1{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#222;
+
+    margin-bottom:12px;
+
+}
+
+
+/*--- Description ---*/
+
+.description{
+
+    font-size:15px;
+
+    color:#777;
+
+    line-height:1.6;
+
+    margin-bottom:35px;
+
+}
+
+
+/*--- Responsive Design ---*/
+
+@media(max-width:992px){
+
+    .forgot-container,
+    .signup-container{
+
+        flex-direction:column;
+
+    }
+
+    .image-section{
+
+        height:320px;
+
+    }
+
+    .form-section{
+
+        padding:50px 30px;
+
+    }
+
+}
+
+
+@media(max-width:576px){
+
+    .image-section{
+
+        height:240px;
+
+    }
+
+    .form-section{
+
+        padding:40px 25px;
+
+    }
+
+    .logo{
+
+        font-size:28px;
+
+    }
+
+    .form-wrapper h1{
+
+        font-size:34px;
+
+    }
+
+}
+/*--- Sign Up Form ---*/
+
+.signup-form{
+
+    margin-top:30px;
+
+}
+
+
+/*--- Input Group ---*/
+
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+
+.input-group label{
+
+    display:block;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#333;
+
+    margin-bottom:8px;
+
+}
+
+
+.input-group label span{
+
+    color:#e63946;
+
+}
+
+
+/*--- Input Box ---*/
+
+.input-box{
+
+    display:flex;
+
+    align-items:center;
+
+    border:1px solid #d9d9d9;
+
+    border-radius:8px;
+
+    padding:0 15px;
+
+    height:48px;
+
+    background:#fff;
+
+}
+
+
+.input-box i{
+
+    color:#9ca3af;
+
+    margin-right:12px;
+
+}
+
+
+.input-box input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    font-size:14px;
+
+    background:transparent;
+
+}
+
+
+.input-box input::placeholder{
+
+    color:#b5b5b5;
+
+}
+
+
+/*--- Password Toggle ---*/
+
+.password-toggle{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    color:#9ca3af;
+
+}
+
+
+/*--- Terms ---*/
+
+.terms{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-bottom:24px;
+
+}
+
+
+.terms input{
+
+    width:16px;
+
+    height:16px;
+
+    accent-color:#F4B400;
+
+}
+
+
+.terms label{
+
+    font-size:12px;
+
+    color:#666;
+
+}
+
+
+.terms a{
+
+    color:#F4B400;
+
+    text-decoration:none;
+
+}
+
+
+/*--- Sign Up Button ---*/
+
+.signup-btn{
+
+    width:100%;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#F4B400;
+
+    color:#fff;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.signup-btn:hover{
+
+    background:#d89d00;
+
+}
+
+
+/*--- Divider ---*/
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    margin:28px 0;
+
+}
+
+
+.divider::before,
+
+.divider::after{
+
+    content:"";
+
+    flex:1;
+
+    height:1px;
+
+    background:#e5e7eb;
+
+}
+
+
+.divider span{
+
+    margin:0 12px;
+
+    color:#888;
+
+    font-size:13px;
+
+}
+
+
+/*--- Social Login ---*/
+
+.social-login{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+
+.google-btn,
+
+.apple-btn{
+
+    flex:1;
+
+    height:46px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#efefef;
+
+    font-size:14px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    transition:.3s;
+
+}
+
+
+.google-btn:hover,
+
+.apple-btn:hover{
+
+    background:#e3e3e3;
+
+}
+
+
+.google-btn i{
+
+    color:#EA4335;
+
+    font-size:18px;
+
+}
+
+
+.apple-btn i{
+
+    color:#000;
+
+    font-size:20px;
+
+}
+
+
+/*--- Login Link ---*/
+
+.login-link{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    font-size:13px;
+
+    color:#777;
+
+}
+
+
+.login-link a{
+
+    color:#F4B400;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
