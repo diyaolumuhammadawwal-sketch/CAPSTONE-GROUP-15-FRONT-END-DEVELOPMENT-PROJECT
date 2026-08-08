@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexTicket - Create Account</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="create_style.css">
+
+    <style>
+        /* Status message banner styling */
+        .status-message {
+            padding: 0.75rem 1rem;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+            display: none;
+        }
+        .status-message.error {
+            background-color: #fde8e8;
+            color: #9b1c1c;
+            border: 1px solid #f8b4b4;
+        }
+        .status-message.success {
+            background-color: #def7ec;
+            color: #03543f;
+            border: 1px solid #84e1bc;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Centered Card Container -->
+    <div class="page-container">
+
+        <!-- Left 50% Image Column -->
+        <div class="image-space"></div>
+
+        <!-- Right 50% Form Column -->
+        <div class="form-section">
+            <div class="form-wrapper">
+
+                <!-- Logo -->
+                <div class="brand-logo">
+                    Nex<span class="highlight">Ticket</span>
+                </div>
+
+                <h1 class="form-title">Create Account</h1>
+                <p class="form-subtitle">
+                    Join NexTicket and discover unforgettable events.
+                </p>
+
+                <!-- Dynamic Feedback Alert -->
+                <div id="statusMessage" class="status-message"></div>
+
+                <!-- Sign Up Form Starts Here -->
+                <form class="signup-form" id="signupForm" novalidate>
+
+                    <!-- Full Name Field -->
+                    <div class="input-group">
+                        <label for="fullname">
+                            Full Name<span>*</span>
+                        </label>
+                        <div class="input-box">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="fullname" placeholder="Enter Full Name" required autocomplete="name">
+                        </div>
+                    </div>
+
+                    <!-- Email Address Field -->
+                    <div class="input-group">
+                        <label for="email">
+                            Email Address<span>*</span>
+                        </label>
+                        <div class="input-box">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" id="email" placeholder="Enter Your Email" required autocomplete="email">
+                        </div>
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="input-group">
+                        <label for="password">
+                            Password<span>*</span>
+                        </label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="password" placeholder="Enter Password" required autocomplete="new-password">
+                            <button type="button" class="password-toggle" id="togglePasswordBtn" aria-label="Toggle Password Visibility">
+                                <i class="fa-regular fa-eye" id="togglePasswordIcon"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Terms -->
+                    <div class="terms">
+                        <input type="checkbox" id="terms">
+                        <label for="terms">
+                            I agree to the <a href="#">Terms</a> & <a href="#">Privacy Policy</a>
+                        </label>
+                    </div>
+
+                    <!-- Sign Up Button -->
+                    <button type="submit" id="signupBtn" class="submit-btn">
+                        Sign Up
+                    </button>
+
+                    <!-- Divider -->
+                    <div class="divider">
+                        <span>or sign up with</span>
+                    </div>
+
+                    <!-- Social Login -->
+                    <div class="social-login">
+                        <button type="button" class="google-btn">
+                            <i class="fa-brands fa-google"></i> Google
+                        </button>
+                        <button type="button" class="apple-btn">
+                            <i class="fa-brands fa-apple"></i> Apple
+                        </button>
+                    </div>
+
+                    <!-- Login Link -->
+                    <p class="login-link">
+                        Already have an account? <a href="ProjectD.html">Log In</a>
+                    </p>
+
+                </form>
+                <!-- Sign Up Form Ends Here -->
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Universal API Engine Link -->
+    <script src="api.js"></script>
+
+    <!-- Form Controller & Request Driver -->
+    <script>
+        // Universal API Request Driver Fallback if api.js is missing
+        if (typeof window.apiRequest !== 'function') {
+            window.API_BASE_URL = window.API_BASE_URL || 'http://localhost:5000';
+
+            window.apiRequest = async function(endpoint, method = 'GET', body = null) {
+                const token = localStorage.getItem('authToken');
+                const headers = {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                };
+
+                if (token) {
+                    headers['Authorization'] = `Bearer ${token}`;
+                }
+
+                const config = {
+                    method: method.toUpperCase(),
+                    headers: headers
+                };
+
+                if (body && (method === 'POST' || method === 'PUT' || method === 'PATCH')) {
+                    config.body = JSON.stringify(body);
+                }
+
+                const response = await fetch(`${window.API_BASE_URL}${endpoint}`, config);
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.message || data.error || 'Registration failed');
+                }
+
+                return data;
+            };
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const signupForm = document.getElementById('signupForm');
+            const fullnameInput = document.getElementById('fullname');
+            const emailInput = document.getElementById('email');
+            const passwordInput = document.getElementById('password');
+            const termsCheckbox = document.getElementById('terms');
+            const signupBtn = document.getElementById('signupBtn');
+            const statusMessage = document.getElementById('statusMessage');
+            const togglePasswordBtn = document.getElementById('togglePasswordBtn');
+            const togglePasswordIcon = document.getElementById('togglePasswordIcon');
+
+            function showStatus(text, type = 'error') {
+                statusMessage.textContent = text;
+                statusMessage.className = `status-message ${type}`;
+                statusMessage.style.display = 'block';
+            }
+
+            function clearStatus() {
+                statusMessage.style.display = 'none';
+                statusMessage.textContent = '';
+            }
+
+            // Toggle Password Visibility
+            if (togglePasswordBtn) {
+                togglePasswordBtn.addEventListener('click', () => {
+                    const isPassword = passwordInput.getAttribute('type') === 'password';
+                    passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+                    
+                    togglePasswordIcon.className = isPassword ? 'fa-regular fa-eye-slash' : 'fa-regular fa-eye';
+                });
+            }
+
+            // Form Submission Handler -> POST /api/v1/auth/register
+            if (signupForm) {
+                signupForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    clearStatus();
+
+                    const fullName = fullnameInput.value.trim();
+                    const email = emailInput.value.trim().toLowerCase();
+                    const password = passwordInput.value.trim();
+                    const termsAccepted = termsCheckbox ? termsCheckbox.checked : true;
+
+                    if (!fullName || !email || !password) {
+                        showStatus('Please fill in all required fields.');
+                        return;
+                    }
+
+                    if (!termsAccepted) {
+                        showStatus('You must agree to the Terms & Privacy Policy to create an account.');
+                        return;
+                    }
+
+                    // Split Full Name into firstName and lastName for backend validator
+                    const nameParts = fullName.split(' ');
+                    const firstName = nameParts[0];
+                    const lastName = nameParts.slice(1).join(' ') || firstName; 
+
+                    signupBtn.textContent = 'Creating Account...';
+                    signupBtn.disabled = true;
+
+                    try {
+                        // Send payload matching: { firstName, lastName, email, password }
+                        const result = await apiRequest('/api/v1/auth/register', 'POST', {
+                            firstName: firstName,
+                            lastName: lastName,
+                            email: email,
+                            password: password
+                        });
+
+                        // Store response authentication token and user profile if provided
+                        const token = result.token || (result.data && result.data.token);
+                        const user = result.user || (result.data && result.data.user) || result.data;
+
+                        if (token) {
+                            localStorage.setItem('authToken', token);
+                        }
+                        if (user) {
+                            localStorage.setItem('user', JSON.stringify(user));
+                        }
+
+                        showStatus('Account created successfully! Redirecting...', 'success');
+
+                        // Automatically redirect to organizer dashboard
+                        setTimeout(() => {
+                            window.location.href = 'dashboard.html';
+                        }, 1200);
+
+                    } catch (err) {
+                        console.error('Registration error:', err);
+                        showStatus(err.message || 'Registration failed. Please try again.');
+                    } finally {
+                        signupBtn.textContent = 'Sign Up';
+                        signupBtn.disabled = false;
+                    }
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
